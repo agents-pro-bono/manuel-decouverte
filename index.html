@@ -1,0 +1,1057 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Manuel de la découverte</title>
+<meta name="claude:search" content="Manuel pédagogique en français sur la phase de découverte pour jeunes entrepreneurs : découper son audience, écouter ses mots, relier les acteurs. Sept fiches illustrées avec exemples, cases à cocher, escaliers de preuve et un canvas d'une page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Manuel scolaire : une colonne de lecture, une fiche par étape, une couleur par étape */
+:root{
+  --bg:#FCFBF7;--fg:#1B1B1F;--muted:#55524B;--line:#CFCABD;--soft:#EFEDE6;--card:#FFFFFF;
+  --sun:#FFD84D;--sunbg:#FFF3C4;--inv:#1B1B1F;--invfg:#FFFFFF;--invk:#FFD84D;
+  --c1:#1F5FD1;--c2:#C2410C;--c3:#0B7A68;--c4:#233F73;--c5:#BE185D;--c6:#237A33;--c7:#5B3FB8;
+  --t1:#1F5FD1;--t2:#C2410C;--t3:#0B7A68;--t4:#233F73;--t5:#BE185D;--t6:#237A33;--t7:#5B3FB8;
+  --display:'Unbounded',system-ui,sans-serif;--body:'Atkinson Hyperlegible',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141418;--fg:#ECEAE4;--muted:#A8A49A;--line:#3A3833;--soft:#23232A;--card:#1C1C21;
+  --sunbg:#3A3116;--inv:#ECEAE4;--invfg:#141418;--invk:#8A5A00;
+  --t1:#8DB1F7;--t2:#F5996B;--t3:#5CCFB8;--t4:#9DB4E8;--t5:#F27DAE;--t6:#7FD08D;--t7:#B5A2F2;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141418;--fg:#ECEAE4;--muted:#A8A49A;--line:#3A3833;--soft:#23232A;--card:#1C1C21;
+  --sunbg:#3A3116;--inv:#ECEAE4;--invfg:#141418;--invk:#8A5A00;
+  --t1:#8DB1F7;--t2:#F5996B;--t3:#5CCFB8;--t4:#9DB4E8;--t5:#F27DAE;--t6:#7FD08D;--t7:#B5A2F2;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:760px;margin:0 auto;padding-block:32px 80px}
+h1,h2,h3,h4,.disp{font-family:var(--display);letter-spacing:-0.01em;text-wrap:balance;margin:0}
+p{margin:0 0 14px;text-wrap:pretty}
+ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
+a{color:var(--t1)}a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.s1{--c:var(--c1);--ct:var(--t1)}.s2{--c:var(--c2);--ct:var(--t2)}.s3{--c:var(--c3);--ct:var(--t3)}.s4{--c:var(--c4);--ct:var(--t4)}.s5{--c:var(--c5);--ct:var(--t5)}.s6{--c:var(--c6);--ct:var(--t6)}.s7{--c:var(--c7);--ct:var(--t7)}
+.tint{background:color-mix(in srgb,var(--c) 11%,var(--bg))}
+
+/* Couverture */
+.cover{position:relative;overflow:hidden;border-radius:28px;background:var(--card);border:1.5px solid var(--line);padding:200px 32px 32px}
+.stripes{position:absolute;left:-60px;right:-60px;top:-30px;transform:rotate(-7deg);display:flex;flex-direction:column;gap:8px}
+.stripes span{height:20px}
+.sticker{display:inline-block;transform:rotate(-4deg);background:var(--sun);color:#1B1B1F;font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.cover h1{font-size:clamp(38px,8vw,64px);line-height:1;font-weight:800;margin:18px 0 14px;letter-spacing:-0.03em}
+.cover h1 .a{color:var(--t2)}.cover h1 .b{color:var(--t3)}
+.lede{font-size:19px;color:var(--muted);max-width:560px}
+.toc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:26px}
+.toc a{display:block;background:var(--c);color:#fff;text-decoration:none;border-radius:12px;padding:10px 6px;text-align:center;font-family:var(--display);font-size:11px;font-weight:700;line-height:1.3}
+.toc a b{display:block;font-size:20px}
+.toc a:hover{filter:brightness(1.1)}
+@media (max-width:620px){.toc{grid-template-columns:repeat(4,minmax(0,1fr))}.cover{padding-top:150px}}
+
+/* Parties */
+.part{margin-top:72px}
+.part>.sticker{margin-bottom:16px}
+.part h2{font-size:clamp(28px,5vw,40px);line-height:1.08;font-weight:800;margin-bottom:18px}
+.part h3{font-size:20px;font-weight:700;margin:40px 0 12px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.grid2>*,.grid3>*{min-width:0}
+@media (max-width:620px){.grid2,.grid3{grid-template-columns:1fr}}
+.box{border-radius:16px;padding:18px 22px}
+.lab{display:inline-block;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--c,var(--fg));color:#fff;margin-bottom:10px}
+.clef{border:2px solid var(--fg);border-radius:16px;background:var(--card);padding:18px 20px;font-size:15px;line-height:1.45}
+.clef .cn{display:block;font-family:var(--display);font-size:20px;font-weight:800}
+.clef .ce{display:block;font-size:13px;color:var(--muted);margin:4px 0 10px}
+.clef p{margin:0 0 12px}
+.key{border-radius:16px;background:var(--c);color:#fff;padding:20px}
+.key b{display:block;font-family:var(--display);font-size:36px;line-height:1}
+.key span{display:block;font-family:var(--display);font-size:17px;font-weight:700;margin:10px 0 4px}
+.person{display:flex;gap:18px;align-items:flex-start;margin:18px 0}
+.person>div{min-width:0}
+.ava{flex:0 0 auto;width:56px;height:56px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:22px}
+.outline{border:1.5px solid var(--c,var(--fg));border-radius:16px;padding:18px 22px;margin:16px 0}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+
+/* Tableaux */
+.tw{overflow-x:auto;margin:12px 0 18px}
+table{width:100%;min-width:520px;border-collapse:collapse;font-size:15px;line-height:1.45}
+th{font-family:var(--display);font-size:12px;font-weight:700;text-align:left;padding:8px 10px;border-bottom:2px solid var(--fg);vertical-align:bottom}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+
+/* Fiches */
+.fiche{margin-top:80px;padding-top:48px;border-top:2px dashed var(--line)}
+.head{position:relative;border-radius:26px;background:var(--c);color:#fff;padding:30px 28px 24px}
+.head .sticker{position:absolute;right:22px;top:-15px;transform:rotate(6deg)}
+.htop{display:flex;gap:20px;align-items:center}
+.num{font-family:var(--display);font-weight:800;font-size:clamp(72px,14vw,104px);line-height:.85}
+.head h2{font-size:clamp(24px,4.6vw,32px);line-height:1.12;font-weight:800;color:#fff;margin:0;min-width:0}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.info>div{background:rgba(255,255,255,.16);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.4;min-width:0}
+.info b{display:block;font-family:var(--display);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.hfoot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-end;margin-top:18px}
+.dots{display:flex;gap:6px;align-items:center}
+.dots a{display:block;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.4) 0 7px,transparent 7.5px)}
+.dots a.d{background:radial-gradient(circle,rgba(255,255,255,.85) 0 7px,transparent 7.5px)}
+.dots a.n{background:radial-gradient(circle,#fff 0 12px,transparent 12.5px)}
+.dots a:hover{background:radial-gradient(circle,#fff 0 10px,transparent 10.5px)}
+.dots a:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.fills{display:flex;gap:12px;align-items:center;font-size:14px}
+.mini{display:grid;grid-template-columns:1fr 1.5fr 1fr;grid-template-rows:12px 22px 22px 18px;gap:3px;width:130px}
+.mini i{display:block;padding:0;margin:0;border:0;background:rgba(255,255,255,.28);border-radius:3px}.mini i.on{background:#fff}
+.mini .m{grid-area:1/1/2/4}.mini .q{grid-area:2/1/4/2}.mini .c{grid-area:2/2/4/3}.mini .k{grid-area:2/3/3/4}.mini .f{grid-area:3/3/4/4}.mini .v{grid-area:4/1/5/2}.mini .e{grid-area:4/2/5/3}.mini .s{grid-area:4/3/5/4}
+@media (max-width:620px){.info{grid-template-columns:1fr}}
+.why{font-size:19px;font-style:italic;margin:26px 0 0;padding-left:16px;border-left:4px solid var(--c)}
+.rub{display:inline-block;font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:38px 0 12px;padding:7px 14px;border-radius:999px;background:var(--c);color:#fff}
+.fiche h4{font-size:16px;font-weight:700;margin:24px 0 8px}
+.k{display:block;font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.saviez{background:var(--sunbg);border-radius:16px;padding:18px 22px;margin:20px 0}
+.astuce{border-radius:16px;padding:16px 20px;margin:12px 0}
+.astuce .k{color:var(--ct)}
+.tom{display:flex;gap:16px;border-left:4px solid var(--line);padding:2px 0 2px 16px;margin:20px 0}
+.tom>div{min-width:0}
+.tom .av{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--fg);color:var(--bg);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800}
+.chk{list-style:none;padding:0;margin:0 0 10px}
+.chk li{position:relative;padding-left:32px}
+.chk label{cursor:pointer;display:block}
+.chk input{position:absolute;left:0;top:3px;width:18px;height:18px;accent-color:var(--c);margin:0}
+.chk input:checked+span{text-decoration:line-through;color:var(--muted)}
+.time{font-size:14px;color:var(--muted)}
+.warn{margin:30px 0 0}
+.retiens{background:var(--inv);color:var(--invfg);border-radius:16px;padding:20px 24px;margin:30px 0 14px;font-size:19px;line-height:1.45}
+.retiens .k{color:var(--invk)}
+:root:not([data-theme="dark"]) .retiens .k{color:var(--invk)}
+.valid{border-left:4px solid var(--c);padding:2px 0 2px 16px;margin:20px 0 0}
+.valid .k{color:var(--ct)}
+.more{margin-top:34px;padding-top:20px;border-top:1.5px solid var(--line)}
+
+/* Schémas */
+.stair{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;margin:18px 0 6px}
+.stair>div{min-width:0}
+.stair .cap{font-size:13px;line-height:1.35;margin-bottom:8px}
+.stair .bar{border-radius:10px 10px 0 0;padding:10px;font-family:var(--display);font-size:12px;font-weight:700;background:var(--soft)}
+.stair .bar.on{background:var(--c);color:#fff}
+.stair .bar small{display:block;font-family:var(--body);font-weight:400;font-size:13px;margin-top:4px}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);border-top:2px solid var(--fg);padding-top:6px;margin-bottom:18px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 14px;font-size:14px;text-align:center}
+.seg div{border-radius:12px;padding:12px 6px;border:1.5px solid var(--c)}
+.seg .on{background:var(--c);color:#fff;font-weight:700}
+@media (max-width:520px){.seg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.map{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr) 46px minmax(0,1fr);gap:10px 4px;font-size:14px;line-height:1.35}
+.node{border-radius:12px;padding:10px;text-align:center;border:1.5px solid var(--fg);background:var(--card)}
+.node b{display:block;font-family:var(--display);font-size:12px;margin-bottom:2px}
+.node.thing{border-style:dashed;border-color:var(--muted)}
+.node.on{background:var(--c);color:#fff;border-color:var(--c)}
+.arr{font-size:12px;color:var(--muted);text-align:center;align-self:center}
+.rows .row{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px;background:var(--card);font-size:15px}
+.rows .row span:last-child{margin-left:auto;font-size:13px;color:var(--muted)}
+.pas{border-radius:50%;background:var(--c);flex:0 0 auto}
+.quad{display:grid;grid-template-columns:84px repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 8px}
+.quad>div{min-width:0}
+.q{border-radius:14px;padding:14px;font-size:14px;line-height:1.4}
+.q b{display:block;font-family:var(--display);font-size:12px;margin-bottom:6px}
+.ql{font-family:var(--display);font-size:11px;font-weight:700;align-self:center}
+.bub{border-radius:18px;padding:14px 18px;max-width:520px}
+.frise{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.frise div{display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--display);font-size:11px;font-weight:700}
+.frise i{width:52px;height:52px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;font-weight:800}
+@media (max-width:520px){.frise i{width:38px;height:38px;font-size:15px}.frise div{font-size:9.5px}}
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:8px}
+.cell{border-radius:12px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 8%,var(--bg));padding:12px 14px;font-size:14px;line-height:1.4;min-width:0}
+.cell b{display:block;font-family:var(--display);font-size:12px;margin-bottom:6px;color:var(--ct)}
+.cell em{display:block;color:var(--muted);margin-top:6px;font-size:13px}
+@media (max-width:560px){.cv{grid-template-columns:1fr}.cv .cell{grid-column:auto!important;grid-row:auto!important}}
+.rt{display:grid;grid-template-columns:44px minmax(0,170px) minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.rt .n{width:40px;height:40px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800}
+.rt .t{font-family:var(--display);font-size:14px;font-weight:700}
+@media (max-width:520px){.rt{grid-template-columns:40px minmax(0,1fr)}.rt>div:last-child{grid-column:2}}
+.foot{margin-top:56px;padding-top:14px;border-top:1.5px solid var(--fg);display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
+.tree{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);align-items:center;margin:22px 0 10px}
+.troot{border:2px solid var(--fg);border-radius:14px;padding:16px 12px;font-family:var(--display);font-weight:700;font-size:15px;line-height:1.3;text-align:center;background:var(--card)}
+.tbs{border-left:2px solid var(--line);margin-left:22px;display:flex;flex-direction:column;gap:18px;padding-block:4px}
+.tb{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;position:relative;padding-left:20px}
+.tb::before{content:"";position:absolute;left:0;width:20px;top:50%;border-top:2px solid var(--line)}
+.tbn{border-radius:12px;padding:12px 8px;font-family:var(--display);font-weight:700;font-size:14px;text-align:center;background:var(--c);color:#fff}
+.leaves{border-left:2px solid var(--line);margin-left:16px;display:flex;flex-direction:column;gap:6px;padding:2px 0 2px 16px;min-width:0}
+.leaf{position:relative;border-radius:10px;padding:7px 12px;font-size:14px;line-height:1.35;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px}
+.leaf::before{content:"";position:absolute;left:-18px;top:50%;width:16px;border-top:2px solid var(--line)}
+.leaf small{font-size:12px;color:var(--muted)}
+.leaf.core{background:color-mix(in srgb,var(--c) 16%,var(--bg));border:2px solid var(--c);font-weight:700}
+.leaf.later{background:var(--card);border:1.5px solid var(--line)}
+.leaf.off{border:1.5px dashed var(--muted);color:var(--muted)}
+.leaf.dim{display:block;background:var(--card);border:1.5px solid var(--line)}
+.leaf .dq{font-weight:700;margin-right:8px}
+.val{white-space:nowrap}
+.val+.val::before{content:" · ";color:var(--muted);font-weight:400;text-decoration:none;display:inline-block;margin:0 2px}
+.val.on{font-weight:700;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2.5px;text-underline-offset:4px}
+.legend u{text-decoration-color:var(--c);text-decoration-thickness:2.5px;text-underline-offset:4px;font-weight:700;color:var(--fg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:22px;height:13px;border-radius:4px;display:inline-block}
+@media (max-width:620px){.tree{grid-template-columns:1fr}.troot{justify-self:start;margin-bottom:0}.tbs{margin-left:22px;padding-top:14px}.tb{grid-template-columns:1fr;gap:8px}.tbn{justify-self:start;padding:8px 14px}.leaves{margin-left:6px}}
+.dlg{border-radius:16px;border:2px solid var(--line);margin:14px 0;overflow:hidden;background:var(--card)}
+.dlg.bad{border-style:dashed;border-color:var(--muted)}
+.dlg.good{border-color:var(--c)}
+.dh{font-family:var(--display);font-size:13px;font-weight:700;padding:12px 16px;background:var(--soft)}
+.dlg.good .dh{background:var(--c);color:#fff}
+.ln{display:grid;grid-template-columns:48px minmax(0,1.25fr) minmax(0,1fr);gap:12px;padding:10px 16px;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.ln b{font-family:var(--display);font-size:11px;padding-top:3px}
+.ln p{margin:0}
+.ln em{font-style:normal;font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+.dlg.good .ln em{border-color:var(--c)}
+.df{padding:12px 16px;border-top:1px solid var(--line);font-size:15px;font-weight:700}
+.dlg.plain .ln{grid-template-columns:48px minmax(0,1fr)}
+@media (max-width:620px){.ln{grid-template-columns:44px minmax(0,1fr)}.ln em{grid-column:2}}
+.pits{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.pit{background:var(--sunbg);border-radius:3px;padding:8px 10px;font-size:14px;line-height:1.35;max-width:220px}
+.pit small{display:block;margin-top:4px;font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.pgrp{font-family:var(--display);font-size:12px;font-weight:700;margin:14px 0 0}
+.msg{border-left:4px solid var(--c);background:var(--soft);border-radius:0 12px 12px 0;padding:12px 16px;margin:12px 0;font-size:16px}
+.exo{border:1.5px solid var(--line);border-radius:16px;padding:16px 20px;margin:12px 0;background:var(--card)}
+.exo ol{margin:8px 0 0;padding-left:22px}
+details.cor{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;font-weight:700;color:var(--ct)}
+.relay{margin:22px 0 0;font-size:16px}
+.relay b{color:var(--ct)}
+.loop{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr) minmax(0,.8fr);gap:10px;margin:18px 0}
+.mom{border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:14px;min-width:0}
+.mom>b{display:block;font-family:var(--display);font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:10px}
+.pill{display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:12px;font-weight:700;margin-bottom:6px}
+.pill i{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;font-weight:800}
+.swing{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);gap:6px;align-items:center}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px;margin:14px 0;font-size:15px;line-height:1.45}
+.gloss b{font-family:var(--display);font-size:13px}
+@media (max-width:620px){.loop,.gloss{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+
+<header class="cover">
+<div class="stripes" aria-hidden="true"><span style="background:var(--c1)"></span><span style="background:var(--c2)"></span><span style="background:var(--c3)"></span><span style="background:var(--c4)"></span><span style="background:var(--c5)"></span><span style="background:var(--c6)"></span><span style="background:var(--c7)"></span></div>
+<span class="sticker">Manuel de l'entrepreneur</span>
+<h1>Découper, <span class="a">écouter</span>, <span class="b">relier</span></h1>
+<p class="disp" style="font-size:20px;font-weight:500;margin-bottom:12px">La recette de la phase de découverte, en sept fiches</p>
+<p class="lede">Ton idée est géniale. C'est en tout cas ce que dit ta mère. Voici comment vérifier que des gens ont vraiment ce problème, avant de développer ta solution.</p>
+<nav class="toc" aria-label="Les sept fiches">
+<a class="s1" href="#fiche1"><b>1</b>Découper</a><a class="s2" href="#fiche2"><b>2</b>Écouter</a><a class="s3" href="#fiche3"><b>3</b>Relier</a><a class="s4" href="#fiche4"><b>4</b>Pondérer</a><a class="s5" href="#fiche5"><b>5</b>Trier</a><a class="s6" href="#fiche6"><b>6</b>Vérifier</a><a class="s7" href="#fiche7"><b>7</b>Engager</a>
+</nav>
+</header>
+
+<section class="part" id="principes">
+<span class="sticker">Partie 1 · Les principes</span>
+<h2>Six mois pour rien</h2>
+<div class="person s2"><div class="ava" aria-hidden="true">L</div><div><p><strong>Léa, 23 ans</strong>, veut aider les restaurants à moins gaspiller. L'histoire est inventée, mais tu la connais déjà : elle arrive tous les jours. Léa interroge une dizaine de « restaurateurs » et leur demande s'ils ont un problème de gaspillage. Tous répondent que oui, c'est important. Encouragée, elle développe une app pendant six mois. Personne ne l'utilise. Pas même ceux qui trouvaient ça important.</p></div></div>
+<div class="outline s2"><span class="lab">Trois erreurs</span>
+<ul style="margin:0"><li>Elle a interrogé des gens <strong>trop différents</strong> : leurs réponses se sont annulées.</li><li>Elle a utilisé <strong>son mot</strong>, « gaspillage », qui met les restaurateurs sur la défensive.</li><li>Elle a demandé leur avis sur <strong>l'avenir</strong> au lieu de les faire raconter ce qu'ils avaient réellement fait.</li></ul></div>
+<p>Bonne nouvelle : Léa recommence, et cette fois tu la suis pas à pas. C'est le <strong>fil rouge</strong> de ce manuel. À chaque étape, tu verras ce qu'elle fait autrement.</p>
+<div class="person s7"><div class="ava" aria-hidden="true">T</div><div><p><strong>Et Tom ?</strong> Tom, 21 ans, vit en kot avec quatre colocataires qu'il ne connaissait pas avant la rentrée. Chaque mois, c'est la même scène : qui a payé les courses, qui doit combien pour internet, qui n'a pas encore remboursé. Il veut créer une app pour partager toutes les dépenses de colocation, et ses amis lui disent tous que c'est une super idée. Évidemment : ce sont ses amis.</p><p>C'est exactement le point de départ de Léa : une audience large, une solution déjà en tête, et des encouragements qui ne prouvent rien. Tu retrouveras Tom dans les exercices de l'annexe A : ce sera à toi d'appliquer la méthode à son cas.</p></div></div>
+
+<h3>D'où tu pars : un sujet, des gens, un problème supposé</h3>
+<p>Léa est partie d'une solution : une app. Toi, tu pars de trois choses, et aucune n'est une solution.</p>
+<div class="tw"><table>
+<thead><tr><th>Ton point de départ</th><th>Ce que c'est</th><th>Chez Léa</th><th>À quoi ça sert ensuite</th></tr></thead>
+<tbody>
+<tr><td><strong>Une thématique</strong></td><td>Le terrain qui t'intéresse, dit de façon neutre</td><td>Les commandes et les stocks en restauration</td><td>À ouvrir l'entretien : tu fais raconter la thématique (fiche 2)</td></tr>
+<tr><td><strong>Une audience</strong></td><td>Les gens qui vivent cette thématique</td><td>Les restaurateurs</td><td>À découper en groupes (fiche 1)</td></tr>
+<tr><td><strong>Un problème supposé</strong></td><td>Ce que tu crois qui coince pour eux</td><td>« Ils gaspillent trop »</td><td>À vérifier, sans jamais le souffler (fiches 2 et 6)</td></tr>
+</tbody></table></div>
+<p>Le mot qui compte est <strong>supposé</strong>. Ton problème est une hypothèse, pas encore un fait, même si quelqu'un te l'a raconté. Un ami qui s'en plaint, un article, ta propre expérience : ce sont des raisons de s'y intéresser, pas des preuves. Il ne devient un fait que lorsque plusieurs personnes d'un même groupe l'amènent d'elles-mêmes, avec leurs mots, et qu'elles ont déjà fait quelque chose pour s'en sortir. Tout ce manuel sert à le confronter au terrain. Il en sortira confirmé, corrigé ou remplacé, et les trois issues sont de bonnes nouvelles.</p>
+<p>Garde les trois séparés. La thématique est large et neutre : c'est d'elle que tu parles en entretien. Le problème supposé reste dans ta poche : si tu le nommes, les gens te le confirmeront par politesse.</p>
+
+<h3>Les trois clés : découper, écouter, relier</h3>
+<p>Pour éviter ces erreurs, le manuel donne trois clés. Ce ne sont pas des étapes, mais trois façons de regarder, qui s'apprennent comme une langue : quelques structures d'abord, puis l'usage. La recette compte sept étapes, et chacune fait travailler l'une des trois clés.</p>
+<div class="grid3">
+<div class="clef"><span class="cn">Découper</span><span class="ce">Pour ne pas mélanger des gens trop différents</span><p>Quels groupes vivent le problème différemment, et lequel choisir ?</p><div class="pill s1"><i>1</i>Découper</div><div class="pill s5"><i>5</i>Trier</div></div>
+<div class="clef"><span class="cn">Écouter</span><span class="ce">Pour entendre des faits, dits avec leurs mots</span><p>Avec quels mots en parlent-ils, et s'y reconnaissent-ils ?</p><div class="pill s2"><i>2</i>Écouter</div><div class="pill s6"><i>6</i>Vérifier</div><div class="pill s7"><i>7</i>Engager</div></div>
+<div class="clef"><span class="cn">Relier</span><span class="ce">Pour voir ce qu'une seule personne ne montre pas</span><p>Qui fait quoi, où est-ce que ça coince, et qu'est-ce qui pèse le plus ?</p><div class="pill s3"><i>3</i>Relier</div><div class="pill s4"><i>4</i>Pondérer</div></div>
+</div>
+<p><strong>Découper.</strong> « Restaurateur » cache une brasserie, un gastronomique, une cantine collective et une dark kitchen (une cuisine qui ne fait que de la livraison). La cantine sait à l'avance combien de repas elle servira et peut commander au plus juste ; la brasserie en terrasse dépend de la météo, doit prévoir large et perd ce qui n'a pas été vendu.</p>
+<div class="grid2 s2">
+<div class="box" style="border:1.5px dashed var(--muted)"><strong>« Avez-vous un problème de gaspillage ? »</strong><div class="muted" style="margin-top:6px">« Non, on fait attention. »</div></div>
+<div class="box tint"><strong>« Comment avez-vous suivi votre food cost le mois dernier ? »</strong><div style="margin-top:6px">Un vrai récit, avec des chiffres et des outils bricolés.</div></div>
+</div>
+<p><strong>Écouter.</strong> « Gaspillage » sonne comme un reproche, alors ils se défendent ; « food cost » est leur propre outil de gestion, alors ils racontent.</p>
+<p><strong>Relier.</strong> Le fournisseur ne vend la crème qu'en bidons de 5 kg. Le chef n'a besoin que de 3 kg : les 2 kg restants périment et finissent à la poubelle. Le gaspillage ne vient pas de la cuisine, mais de la relation entre le chef et son fournisseur. En questionnant uniquement le chef sur sa cuisine, Léa ne l'aurait jamais découvert.</p>
+
+<h3>Où tu vas : une seule page à remplir</h3>
+<p>Tout le manuel sert à remplir une page, le <strong>canvas de découverte</strong>. Chaque case correspond à une étape, et chaque case devra porter sa preuve. La voici vide ; tu la retrouveras remplie par Léa dans la partie 3.</p>
+<div class="cv">
+<div class="cell s2" style="grid-column:1 / 4"><b>2 · Leurs mots</b>Les mots et les phrases entendus, tels quels</div>
+<div class="cell s1" style="grid-row:span 2"><b>1 · Pour qui</b>Les groupes, et celui que tu choisis</div>
+<div class="cell s3" style="grid-row:span 2"><b>3 · La carte</b>Qui souffre, qui décide, qui paie, où ça coince, et quand</div>
+<div class="cell s4"><b>4 · Ce qui compte</b>Le poids de chaque groupe</div>
+<div class="cell s5"><b>5 · Au frigo</b>Les pistes mises de côté</div>
+<div class="cell s6"><b>6 · Leur problème</b>Une phrase, avec leurs mots</div>
+<div class="cell s7"><b>7 · L'engagement</b>Le geste obtenu</div>
+<div class="cell s7"><b>7 · La solution</b>Une phrase, avec leurs mots</div>
+</div>
+</section>
+
+<section class="part" id="recette">
+<span class="sticker">Partie 2 · La recette</span>
+<h2>Sept étapes, une boucle</h2>
+<p>La découverte n'est pas une ligne droite, et c'est une bonne nouvelle : tu as le droit de te tromper, à condition de retourner écouter. Tant que l'audience ne se reconnaît pas dans ta description de son problème, tu y retournes. Le signe que tu avances : ta carte change. Si elle ne bouge pas après une série d'entretiens, tu n'as pas écouté : tu as cherché des applaudissements.</p>
+<p>Les fiches sont numérotées dans l'ordre où tu les apprends. Mais tu ne les joues pas une seule fois à la suite : tu prépares, puis tu alternes entre le terrain et la table, et tu ne sors de la boucle que lorsque le test de reformulation réussit.</p>
+<div class="loop">
+<div class="mom"><b>Avant</b><div class="pill s1"><i>1</i>Découper</div><p class="small muted" style="margin:8px 0 0">Une fois au départ, puis chaque fois que tu redécoupes.</p></div>
+<div class="mom" style="border:2px solid var(--fg)"><b>La boucle</b>
+<div class="swing"><div><div class="small muted" style="margin-bottom:6px">Sur le terrain</div><div class="pill s2"><i>2</i>Écouter</div><div class="pill s6"><i>6</i>Vérifier</div></div><div style="text-align:center;font-size:22px" aria-hidden="true">⇄</div><div><div class="small muted" style="margin-bottom:6px">À la table</div><div class="pill s3"><i>3</i>Relier</div><div class="pill s4"><i>4</i>Pondérer</div><div class="pill s5"><i>5</i>Trier</div></div></div>
+<p class="small muted" style="margin:8px 0 0">La phrase de l'étape 6 se lit à la fin d'un entretien. Si on te corrige, tu retournes écouter.</p></div>
+<div class="mom"><b>Après</b><div class="pill s7"><i>7</i>Engager</div><p class="small muted" style="margin:8px 0 0">Quand trois personnes d'affilée répondent « c'est exactement ça ».</p></div>
+</div>
+<p><strong>Pour un premier tour, trois fiches suffisent</strong> : la 1 (choisir un groupe), la 2 (faire raconter cinq personnes) et la 6 (vérifier ta phrase). Les fiches 3, 4 et 5 prennent leur sens au deuxième tour, quand tu as assez de post-it pour dessiner et trier. La fiche 7 n'arrive que lorsque la 6 est validée.</p>
+<h3>Les ingrédients</h3>
+<ul>
+<li>Ton point de départ, écrit en une phrase : une thématique, une audience, un problème supposé</li>
+<li>Cinq personnes à contacter dans un premier groupe</li>
+<li>Des post-it, un par mot entendu, et le canvas de découverte imprimé en A3 pour les poser</li>
+<li>Des pastilles de trois tailles</li>
+<li>Une boîte « frigo » pour les pistes mises de côté</li>
+<li>Une liste de mots interdits, ceux de ta propre solution</li>
+</ul>
+<div class="saviez"><span class="k">Le temps de cuisson</span>À titre indicatif : plusieurs tours de boucle et une vingtaine d'entretiens ou plus, soit quelques semaines à temps partiel. Ce qui compte n'est pas le nombre, mais le moment où la carte cesse de bouger et où le test de reformulation réussit.</div>
+<p class="small muted">Dans chaque fiche, les cases « À toi de jouer » se cochent directement sur cette page.</p>
+</section>
+
+<!-- FICHE 1 -->
+<section class="fiche s1" id="fiche1">
+<div class="head"><span class="sticker">Fiche 1 sur 7</span>
+<div class="htop"><div class="num">1</div><h2>Découper et choisir qui interroger</h2></div>
+<div class="info"><div><b>Objectif</b>Savoir à qui parler en premier</div><div><b>Durée</b>Une à deux heures</div><div><b>Matériel</b>Ton point de départ en une phrase, une feuille, un crayon</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="n" aria-current="step" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Pour qui</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q on"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : si tu interroges tout le monde, tu n'apprends rien de personne. Des gens trop différents donnent des réponses qui s'annulent.</p>
+<p class="relay"><b>Tu arrives avec</b> ton point de départ : une thématique, une audience, un problème supposé <span aria-hidden="true">→</span> <b>tu repars avec</b> 3 ou 4 groupes, un groupe choisi et 5 personnes à contacter.</p>
+<span class="rub">Comment faire</span>
+<p><strong>Un premier découpage, puis un découpage corrigé.</strong> Un groupe, c'est une partie de ton audience qui vit le problème de la même façon. Commence par découper de l'extérieur, avec ce que tu peux observer sans parler à personne : la taille, le type d'établissement, la prévisibilité de la demande. Ce premier découpage est faux, et c'est prévu : il sert seulement à choisir qui interroger. Tes entretiens feront apparaître d'autres lignes de partage, qui traversent souvent les premières.</p>
+<span class="rub">Chez Léa</span>
+<div class="seg"><div class="on">Cantine collective<br><span style="font-weight:400">choisie</span></div><div>Brasserie</div><div>Gastronomique</div><div>Dark kitchen</div></div>
+<p>« Restaurateurs » devient quatre groupes. Elle commence par les cantines : leur demande est prévisible, leurs pertes se mesurent facilement, et elles sont faciles à trouver.</p>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f1a"><span>Écris ton point de départ : ta thématique, ton audience et ton problème supposé</span></label></li>
+<li><label><input type="checkbox" id="f1b"><span>Liste tous les types de personnes qui pourraient être concernées</span></label></li>
+<li><label><input type="checkbox" id="f1c"><span>Regroupe-les en 3 ou 4 groupes, selon une différence visible de l'extérieur : taille, type d'activité, fréquence du problème</span></label></li>
+<li><label><input type="checkbox" id="f1d"><span>Entoure le groupe que tu vas interroger en premier</span></label></li>
+<li><label><input type="checkbox" id="f1e"><span>Note 5 personnes de ce groupe à contacter. Si tu ne sais pas où les chercher, lis <a href="#trouver">« Trouver cinq personnes », dans l'annexe A</a></span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Je m'intéresse à [thématique]. Je suppose que [audience], quand [situation], [problème supposé]. » Par exemple : « Je m'intéresse aux commandes en restauration. Je suppose que les restaurateurs, quand ils commandent pour la semaine, prennent trop et jettent. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Ton point de départ ne contient aucune solution, et ton problème est écrit comme une supposition.</li>
+<li>Chaque groupe se reconnaît de l'extérieur, sans poser une seule question.</li>
+<li>Aucun groupe n'est défini par ta solution.</li>
+<li>Tu sais où trouver cinq personnes du groupe choisi cette semaine.</li>
+</ul>
+<p class="time">Environ 15 minutes.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-1">exercice 1 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Ne découpe pas selon ta solution. « Ceux qui utiliseraient mon app » n'est pas un groupe, c'est un souhait. Découpe selon ce qui distingue vraiment les gens dans leur quotidien.</p>
+<div class="retiens"><span class="k">La règle</span>Choisis un groupe précis avant de parler à qui que ce soit. Tes entretiens corrigeront ton découpage.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>tu peux nommer 3 ou 4 groupes, tu en as choisi un, et tu as 5 personnes à contacter.</div>
+<div class="more"><span class="k">Pour s'exercer</span><p style="margin:0">Tu peux aussi découper une promesse plutôt qu'une audience. <a href="#annexe-b">L'annexe B</a> le fait sur un produit connu, l'iPod.</p></div>
+</section>
+
+<!-- FICHE 2 -->
+<section class="fiche s2" id="fiche2">
+<div class="head"><span class="sticker">Fiche 2 sur 7</span>
+<div class="htop"><div class="num">2</div><h2>Écouter l'audience</h2></div>
+<div class="info"><div><b>Objectif</b>Comprendre le problème avec leurs mots</div><div><b>Durée</b>5 entretiens de 30 à 45 minutes</div><div><b>Matériel</b>Une question d'ouverture, quelques relances, des post-it, un crayon</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="n" aria-current="step" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Leurs mots</strong></span><div class="mini" aria-hidden="true"><i class="m on"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : le problème existe dans leurs mots et dans leurs gestes. Pas dans ta tête.</p>
+<p class="relay"><b>Tu arrives avec</b> un groupe choisi et 5 personnes à contacter <span aria-hidden="true">→</span> <b>tu repars avec</b> des récits notés mot pour mot, les signes de problème repérés, et une marche par personne.</p>
+<p style="margin-top:22px">Un entretien ne sert pas à demander aux gens s'ils ont un problème. Fais-les raconter leur pratique, puis cherche le problème dans ce qu'ils ont raconté. D'où deux moments : pendant l'entretien, et dans l'heure qui suit.</p>
+<span class="rub">Comment faire</span>
+<h4>1. Pendant l'entretien : faire raconter</h4>
+<p>Ouvre sur ta thématique, pas sur ton problème supposé : « Racontez-moi comment vous avez passé vos commandes la semaine dernière. » Puis tais-toi, et laisse parler. Interroge sur ce que la personne a fait, jamais sur ce qu'elle ferait, et note ses mots exacts sur des post-it, un mot ou une phrase par post-it.</p>
+<p>Relance uniquement sur ce qu'elle vient de dire (« et ensuite ? », « comment ça s'est passé ? », « vous pouvez me montrer ? »), jamais sur ce que tu espères entendre. Ne nomme pas le problème, ne propose pas de réponses (« plutôt ceci ou cela ? »), ne parle pas de ta solution. Si le problème existe, la personne le fera venir toute seule, et c'est ce qui en fait une preuve. S'il ne vient pas, ce n'est pas elle qui a oublié d'en parler.</p>
+<p>Quand elle laisse échapper une plainte ou une astuce, creuse avec ses mots à elle, au passé : « Vous disiez que le lundi c'est la course : racontez-moi le dernier lundi. » Puis : « Qu'avez-vous déjà essayé ? », « Combien de temps ou d'argent y avez-vous consacré ? », « Pourquoi avoir arrêté ? »</p>
+<p>Voici Léa face à un chef de cantine, avec à droite ce qui se passe vraiment. Son premier essai, raté, est <a href="#exo-2">l'exercice 2 de l'annexe A</a> : à toi de dire ce qui n'allait pas.</p>
+<div class="dlg good"><div class="dh">Léa fait raconter</div>
+<div class="ln"><b>Léa</b><p>« Je cherche à comprendre comment une cantine organise ses commandes. Vous me racontez comment ça s'est passé la semaine dernière ? »</p><em>Elle ouvre sur la pratique, au passé, sans nommer de problème ni de solution.</em></div>
+<div class="ln"><b>Chef</b><p>« Le lundi, je commande pour la semaine. C'est toujours la course, je fais ça entre deux services. »</p><em>Une plainte, qu'il amène lui-même. Post-it : « c'est toujours la course ».</em></div>
+<div class="ln"><b>Léa</b><p>« Et ensuite ? »</p><em>Elle relance sans orienter.</em></div>
+<div class="ln"><b>Chef</b><p>« Je regarde mon tableur de food cost et je commande. La crème, c'est par bidons de 5 kg, alors que j'en utilise trois. »</p><em>Un bricolage (le tableur) et une contrainte imposée (les bidons). Deux mots à lui : « food cost », « bidons ».</em></div>
+<div class="ln"><b>Léa</b><p>« Qu'est-ce que vous avez fait des deux kilos, la semaine dernière ? »</p><em>Elle creuse avec ses mots à lui, sur un épisode précis.</em></div>
+<div class="ln"><b>Chef</b><p>« Poubelle, comme chaque semaine. J'ai demandé des bidons plus petits au fournisseur, il n'en fait pas. »</p><em>Un coût (deux kilos par semaine) et une tentative : il a cherché. Marche 3 de l'escalier, présenté plus bas.</em></div>
+<div class="ln"><b>Léa</b><p>(Elle se tait et finit de noter.)</p><em>Le silence est une relance. Elle ne le remplit pas.</em></div>
+<div class="ln"><b>Chef</b><p>« Franchement, j'aimerais savoir le vendredi combien je servirai. »</p><em>Un désir, venu tout seul.</em></div>
+<div class="df">Ce que Léa note : six post-it, mot pour mot. Elle n'a pas parlé une seule fois de son idée.</div></div>
+<p><strong>Avant ton premier entretien.</strong> Le message pour obtenir le rendez-vous, le déroulé minute par minute, les réponses aux situations difficiles et les exercices corrigés sont dans <a href="#annexe-a">l'annexe A, la boîte à outils de l'entretien</a>.</p>
+<p><strong>Bon à savoir.</strong> Évite d'interroger tes amis et ta famille : ils t'aiment, donc ils te mentent. Une personne que tu connais peut en revanche te présenter quelqu'un.</p>
+<h4>2. Dans l'heure qui suit : repérer les signes</h4>
+<p>Ta mémoire est un mauvais stagiaire : en une heure, elle a remplacé leurs mots par les tiens. Complète donc tes post-it tout de suite, puis cherche les signes d'un problème. Chaque signe servira dans une étape suivante.</p>
+<div class="tw"><table>
+<thead><tr><th>Le signe</th><th>Ce que tu entends</th><th>Chez Léa</th><th>Où il sert ensuite</th></tr></thead>
+<tbody>
+<tr><td><strong>Une plainte</strong></td><td>« ça m'énerve », « c'est la galère », un soupir, un rire gêné</td><td>« Le lundi, c'est toujours la course. »</td><td>L'escalier de l'effort : marche 1</td></tr>
+<tr><td><strong>Un bricolage, un détour</strong></td><td>Un tableur, une astuce, une étape en plus, quelqu'un qu'elle appelle à l'aide</td><td>« Je tiens mon food cost sur un tableur. »</td><td>L'escalier de l'effort : marche 2 ou plus</td></tr>
+<tr><td><strong>Un coût</strong></td><td>Du temps ou de l'argent perdu, et à quelle fréquence</td><td>« Chaque semaine, je jette deux kilos de crème. »</td><td>Fiche 4 : le poids du groupe</td></tr>
+<tr><td><strong>Une contrainte imposée</strong></td><td>Quelqu'un ou une règle qui décide à sa place</td><td>« Le fournisseur ne vend que des bidons de 5 kg. »</td><td>Fiche 3 : un acteur sur la carte</td></tr>
+<tr><td><strong>Un désir</strong></td><td>« j'aimerais », « ceux qui ont ça »</td><td>« J'aimerais savoir le vendredi combien je servirai. »</td><td>Fiche 3 : le désir sur la carte</td></tr>
+</tbody></table></div>
+<h4>3. Situer la personne sur l'escalier de l'effort</h4>
+<p>Les plaintes et les bricolages disent jusqu'où la personne est allée pour s'en sortir. Inutile de demander « est-ce important pour vous ? » : tout est important, pour tout le monde, tout le temps. Quelqu'un que le problème touche vraiment a toujours essayé quelque chose.</p>
+<div class="stair">
+<div><div class="cap">N'en parle que si tu le suggères</div><div class="bar" style="height:40px">0</div></div>
+<div><div class="cap">S'en plaint, sans rien faire</div><div class="bar" style="height:70px">1</div></div>
+<div><div class="cap"><strong>A bricolé</strong> : un tableur maison</div><div class="bar on" style="height:110px">2<small>souvent le meilleur terrain</small></div></div>
+<div><div class="cap">A cherché : pairs, applis testées</div><div class="bar" style="height:140px">3</div></div>
+<div><div class="cap">A payé un logiciel</div><div class="bar" style="height:170px">4</div></div>
+</div>
+<div class="axis"><span>problème imaginé</span><span>problème prouvé</span></div>
+<p>Plus la marche est haute, plus le problème est prouvé. La marche 2 est souvent la plus intéressante : la personne est assez gênée pour bricoler, et aucune solution existante ne la satisfait encore.</p>
+<span class="rub">Chez Léa</span>
+<p>Dans l'heure qui suit l'entretien que tu viens de lire, Léa en tire six post-it, mot pour mot, et note sous chacun le signe qu'elle y voit.</p>
+<div class="pits"><div class="pit">« c'est toujours la course »<small>plainte</small></div><div class="pit">« mon tableur de food cost »<small>bricolage</small></div><div class="pit">« par bidons de 5 kg »<small>contrainte imposée</small></div><div class="pit">« Poubelle, comme chaque semaine »<small>coût : deux kilos</small></div><div class="pit">« J'ai demandé des bidons plus petits »<small>tentative</small></div><div class="pit">« j'aimerais savoir le vendredi combien je servirai »<small>désir</small></div></div>
+<p>Ce chef a demandé d'autres formats à son fournisseur : il a cherché, c'est la marche 3 de l'escalier. Dans ses autres entretiens, Léa entend « food cost » et « pertes », rarement « gaspillage », et plusieurs chefs tiennent un tableur maison : marche 2.</p>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f2a"><span>Avant : écris ta liste de mots interdits, ceux de ta solution</span></label></li>
+<li><label><input type="checkbox" id="f2b"><span>Avant : prépare une question d'ouverture sur ta thématique, sans nommer le problème (« Racontez-moi comment vous avez… la dernière fois »), et quelques relances : « Et ensuite ? », « Comment faites-vous aujourd'hui ? », « Qu'avez-vous déjà essayé ? »</span></label></li>
+<li><label><input type="checkbox" id="f2c"><span>Pendant : note les mots exacts sur des post-it, un mot ou une phrase par post-it</span></label></li>
+<li><label><input type="checkbox" id="f2e"><span>Dans l'heure : marque sur tes post-it les signes d'un problème (plainte, bricolage, coût, contrainte imposée, désir)</span></label></li>
+<li><label><input type="checkbox" id="f2d"><span>Dans l'heure : situe la personne sur l'escalier de l'effort</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Racontez-moi comment vous avez [la pratique] [la dernière fois, la semaine dernière]. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Ta question d'ouverture ne contient ni ton problème, ni ta solution.</li>
+<li>Elle porte sur un moment passé et précis, et on ne peut pas y répondre par oui ou par non.</li>
+<li>Après l'entretien, tu as au moins une phrase mot pour mot pour chaque signe repéré.</li>
+<li>Tu peux dire ce que la personne a fait, pas seulement ce qu'elle pense.</li>
+</ul>
+<p class="time">Prévois 30 à 45 minutes par entretien, et 10 minutes juste après pour relire tes post-it.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-2">exercices 2 à 5 de l'annexe A</a>.</p>
+<div class="saviez"><span class="k">Le saviez-vous ?</span>Le livre <em>The Mom Test</em> de Rob Fitzpatrick tire son nom d'une idée simple : même ta mère te mentira pour te faire plaisir si tu lui demandes si ton idée est bonne. Il faut donc poser des questions auxquelles même elle ne pourrait pas mentir : des questions sur ce qu'elle a réellement fait.</div>
+<div class="retiens"><span class="k">La règle</span>Fais raconter, puis repère. Ce qu'ils ont fait compte. Ce qu'ils feraient « sûrement » ne compte pas.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>tu as mené 5 entretiens qui font raconter la pratique sans nommer le problème, noté les mots exacts sur des post-it, repéré les signes de problème dans chaque récit, et situé chaque personne sur l'escalier de l'effort.</div>
+<div class="more"><span class="k">Pour aller plus loin</span><p style="margin:0"><strong>Une nuance.</strong> L'absence de recherche ne prouve pas toujours l'absence de problème. Elle peut venir de la résignation (« il n'existe rien ») ou d'un problème très récent. Le test : si le problème coûte un temps ou un argent mesurable et que rien n'a été tenté, c'est de la résignation. L'opportunité existe alors, mais il faudra convaincre que le problème peut se résoudre avant de vendre la solution.</p></div>
+</section>
+
+<!-- FICHE 3 -->
+<section class="fiche s3" id="fiche3">
+<div class="head"><span class="sticker">Fiche 3 sur 7</span>
+<div class="htop"><div class="num">3</div><h2>Relier : dessiner la carte</h2></div>
+<div class="info"><div><b>Objectif</b>Voir où le problème se loge entre les acteurs</div><div><b>Durée</b>Une heure, après les entretiens</div><div><b>Matériel</b>Les post-it des entretiens, une grande feuille</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="n" aria-current="step" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>La carte</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c on"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : le problème se cache rarement chez une seule personne. Il se loge entre elles.</p>
+<p class="relay"><b>Tu arrives avec</b> les post-it de tes entretiens et les signes de problème repérés <span aria-hidden="true">→</span> <b>tu repars avec</b> une carte : qui souffre, qui décide, qui paie, où ça coince, et quand.</p>
+<span class="rub">Comment faire</span>
+<p>La matière vient de la fiche 2 : chaque contrainte imposée désigne un acteur, chaque plainte une relation où ça coince, et les désirs s'y ajoutent. Dessine la carte en trois couches : tous les acteurs, y compris ceux qui ne sont pas des personnes ; les désirs à côté des problèmes ; et les moments où le problème devient urgent.</p>
+<h4>Tous les acteurs</h4>
+<p>Celui qui souffre n'est souvent ni celui qui décide, ni celui qui paie. Et la carte ne contient pas que des personnes : les règles, les tendances, et la vraie concurrence, qui est rarement un concurrent direct. Quand l'un de ces acteurs change, il faut revoir la carte, y compris les pistes mises de côté.</p>
+<h4>Le désir, pas seulement le problème</h4>
+<p>Les gens n'agissent pas seulement pour avoir moins d'ennuis, mais aussi pour gagner quelque chose. Le chef de cantine ne veut pas seulement jeter moins : il aimerait savoir le vendredi combien il servira.</p>
+<div class="tw"><table>
+<thead><tr><th></th><th>Problème</th><th>Désir</th></tr></thead>
+<tbody>
+<tr><td><strong>Ce que tu entends</strong></td><td>« ça m'énerve », « on perd du temps »</td><td>« j'aimerais », « ce serait génial », « ceux qui ont ça »</td></tr>
+<tr><td><strong>La preuve</strong></td><td>Ce qu'ils ont essayé pour l'éviter</td><td>Ce qu'ils ont fait pour s'en rapprocher</td></tr>
+<tr><td><strong>Exemple</strong></td><td>Le chef de cantine et son tableur de food cost</td><td>Le chef qui appelle l'école le vendredi pour connaître les effectifs</td></tr>
+</tbody></table></div>
+<h4>Le moment déclencheur</h4>
+<p>Un problème peut ronfler pendant des années sans que personne ne bouge. Cherche le moment où il devient assez aigu pour déclencher une action : un audit, une hausse de prix, un changement de saison, un nouvel arrivant. Ces moments indiquent aussi quand contacter l'audience. La question qui les révèle : « Qu'est-ce qui s'est passé juste avant que vous cherchiez une solution ? »</p>
+<span class="rub">Chez Léa</span>
+<p>Léa reprend les post-it de ses entretiens et se demande, pour chacun : de qui, ou de quoi, parle-t-il ? Chaque réponse place un élément sur la carte.</p>
+<div class="pits"><div class="pit">« par bidons de 5 kg »<small>le fournisseur, et là où ça coince</small></div><div class="pit">« mon tableur de food cost »<small>un outil : la vraie concurrence</small></div><div class="pit">« c'est l'économe qui signe les commandes »<small>qui décide</small></div><div class="pit">« la commune vote le budget »<small>qui paie</small></div><div class="pit">« l'AFSCA nous interdit de resservir »<small>une règle</small></div><div class="pit">« avec les prix qui montent »<small>une tendance</small></div></div>
+<div class="tw"><div class="box" style="background:var(--card);border:1.5px solid var(--line);min-width:520px">
+<div class="disp" style="font-size:14px;font-weight:700;margin-bottom:14px">La carte de Léa : qui souffre, qui décide, qui paie</div>
+<div class="map">
+<div></div><div></div><div></div><div></div><div class="node"><b>Commune</b>paie</div>
+<div></div><div></div><div></div><div></div><div class="arr">↑ budget</div>
+<div class="node"><b>Fournisseur</b>impose ses formats</div><div class="arr">5 kg →</div><div class="node on"><b>Chef de cantine</b>souffre</div><div class="arr">demande →</div><div class="node"><b>Économe</b>décide</div>
+<div class="node thing"><b>AFSCA</b>règles sur les restes</div><div></div><div class="node thing"><b>Tableur maison</b>la vraie concurrence</div><div></div><div class="node thing"><b>Hausse des prix</b>tendance</div>
+</div>
+<p class="time" style="margin:12px 0 0">Trait plein : une personne. Pointillés : ce qui pèse sans être une personne (une règle, un outil, un prix).</p>
+</div></div>
+<p>Le chef souffre, l'économe décide et la commune paie. Chacun a ses mots : le chef parle de commandes, l'économe de budget, la commune de marché public. C'est souvent entre eux qu'une vente se perd.</p>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f3a"><span>Sur une grande feuille, place au centre la personne qui souffre</span></label></li>
+<li><label><input type="checkbox" id="f3b"><span>Ajoute qui décide et qui paie, même si c'est parfois la même personne</span></label></li>
+<li><label><input type="checkbox" id="f3c"><span>Ajoute ce qui pèse sans être une personne : règles, outils, prix, habitudes</span></label></li>
+<li><label><input type="checkbox" id="f3d"><span>Trace les relations, et entoure celle où ça coince</span></label></li>
+<li><label><input type="checkbox" id="f3e"><span>Note un moment déclencheur entendu en entretien</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « [Qui] souffre, [qui] décide, [qui] paie. Ça coince entre [qui] et [qui], quand [moment]. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Chaque acteur vient d'un entretien ; ceux que tu imagines sont en pointillés.</li>
+<li>Tu peux montrer du doigt la relation où ça coince.</li>
+<li>Ton moment déclencheur est un événement (« la facture arrive »), pas un état (« ils en ont assez »).</li>
+</ul>
+<p class="time">Environ 30 minutes.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-6">exercice 6 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Ne dessine pas la carte de tête : tu dessinerais ton idée. Chaque acteur et chaque relation doivent venir d'un entretien. Un acteur que tu imagines reste en pointillés jusqu'à preuve du contraire.</p>
+<div class="retiens"><span class="k">La règle</span>Ne dessine que ce que tu as entendu. Celui qui souffre n'est souvent ni celui qui décide, ni celui qui paie.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>la carte montre qui souffre, qui décide et qui paie, les règles et les outils qui pèsent sur eux, et au moins un moment déclencheur.</div>
+</section>
+
+<!-- FICHE 4 -->
+<section class="fiche s4" id="fiche4">
+<div class="head"><span class="sticker">Fiche 4 sur 7</span>
+<div class="htop"><div class="num">4</div><h2>Pondérer : ce qui compte</h2></div>
+<div class="info"><div><b>Objectif</b>Savoir par où continuer</div><div><b>Durée</b>30 minutes, à chaque tour de boucle</div><div><b>Matériel</b>La carte, des pastilles de trois tailles</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="n" aria-current="step" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Ce qui compte</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k on"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : sans poids, tout se vaut, et tu repars dans toutes les directions à la fois.</p>
+<p class="relay"><b>Tu arrives avec</b> la carte, et les coûts entendus en entretien <span aria-hidden="true">→</span> <b>tu repars avec</b> un poids par groupe, et l'hypothèse à tester au prochain entretien.</p>
+<span class="rub">Comment faire</span>
+<p>Une carte sans poids, c'est un annuaire. Avec des poids, elle te dit où regarder en premier. Une seule question suffit : <strong>où est-ce que ça coince le plus, et combien de personnes l'ont dit ?</strong></p>
+<p>Pose sur chaque groupe une pastille, petite, moyenne ou grande, selon ce que le problème lui coûte : ce sont les coûts repérés en fiche 2. Écris à côté le nombre d'entretiens qui la justifient. Puis vérifie deux choses avant de choisir.</p>
+<ul>
+<li><strong>Ce groupe est-il facile à trouver ?</strong> Un groupe très touché mais introuvable ne sert à rien au départ. Note où trouver ces personnes : réseau, fédération professionnelle, salon, groupe en ligne.</li>
+<li><strong>Combien le problème lui coûte-t-il ?</strong> En temps et en argent : c'est le plafond naturel du prix d'une solution. La question à poser : « Combien cela vous a-t-il coûté le mois dernier ? »</li>
+</ul>
+<span class="rub">Chez Léa</span>
+<p>Après deux tours, Léa a dix entretiens. Elle range ses post-it de coût par groupe : la taille de la pastille en découle.</p>
+<div class="pgrp">Cantine · 5 entretiens · quatre chefs sur cinq jettent chaque semaine : grande pastille</div>
+<div class="pits"><div class="pit">« Poubelle, comme chaque semaine »</div><div class="pit">« deux bidons entamés par mois »</div><div class="pit">« ça part avec les restes du vendredi »</div><div class="pit">« tous les lundis, je vide le frigo »</div><div class="pit">« moi, je ne jette presque rien »</div></div>
+<div class="pgrp">Brasserie · 3 entretiens · on jette certains jours : pastille moyenne</div>
+<div class="pits"><div class="pit">« quand il pleut, je jette la moitié de la terrasse »</div><div class="pit">« l'été, ça va »</div></div>
+<div class="pgrp">Gastronomique · 2 entretiens · peu de pertes : petite pastille</div>
+<div class="pits"><div class="pit">« on ajuste au jour le jour »</div></div>
+<div class="pgrp">Dark kitchen · aucun entretien · pas de pastille, seulement des pointillés</div>
+<p style="margin-top:14px">Le résultat, avant et après :</p>
+<div class="grid2 rows">
+<div><div class="disp small muted" style="font-weight:700;margin-bottom:10px">Sans poids : tout se vaut</div><div class="row">Cantine collective</div><div class="row">Brasserie</div><div class="row">Gastronomique</div><div class="row">Dark kitchen</div></div>
+<div><div class="disp small" style="font-weight:700;margin-bottom:10px">Avec poids : la cantine ressort</div>
+<div class="row" style="border-color:var(--c);border-width:2px;font-weight:700"><span class="pas" style="width:22px;height:22px"></span><span>Cantine</span><span>5 entretiens</span></div>
+<div class="row"><span class="pas" style="width:15px;height:15px"></span><span>Brasserie</span><span>3 entretiens</span></div>
+<div class="row"><span class="pas" style="width:8px;height:8px"></span><span>Gastronomique</span><span>2 entretiens</span></div>
+<div class="row"><span style="width:15px;height:15px;border-radius:50%;border:1.5px dashed var(--muted);flex:0 0 auto"></span><span>Dark kitchen</span><span>aucun</span></div></div>
+</div>
+<p>La cantine ressort : le problème y est fort, cinq entretiens le confirment, et les cantines sont faciles à trouver. Léa écrit ensuite ce qu'elle croit vrai sans l'avoir encore entendu : « le chef peut décider seul d'acheter un outil ». C'est son hypothèse, à tester au prochain entretien.</p>
+<div class="saviez"><span class="k">Le saviez-vous ?</span>Avant de construire son produit, le fondateur de Dropbox a testé l'hypothèse la plus risquée, « les gens veulent-ils vraiment synchroniser leurs fichiers sans effort ? », avec une simple vidéo de démonstration. La liste d'attente est passée de 5 000 à 75 000 inscrits en une nuit.</div>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f4a"><span>Sur chaque groupe de ta carte, pose une pastille petite, moyenne ou grande selon ce que le problème lui coûte</span></label></li>
+<li><label><input type="checkbox" id="f4b"><span>Écris à côté le nombre d'entretiens qui la justifient</span></label></li>
+<li><label><input type="checkbox" id="f4c"><span>Note pour chaque groupe s'il est facile à trouver</span></label></li>
+<li><label><input type="checkbox" id="f4e"><span>Écris ce que tu crois vrai sans l'avoir entendu : c'est ton hypothèse à tester au prochain entretien</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Je crois que [groupe] [fait ou subit quoi]. Je le saurai si au moins [combien] personnes sur [combien] me racontent [un fait précis]. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Chaque pastille a son nombre d'entretiens.</li>
+<li>Ton hypothèse peut être contredite par un entretien.</li>
+<li>Elle dit ce que tu compteras, par exemple « trois chefs sur cinq ».</li>
+</ul>
+<p class="time">Environ 30 minutes.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-7">exercice 7 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Gare à la fausse précision. Après cinq entretiens, « intensité 7,4 » est une intuition déguisée en chiffre. Préfère des échelles grossières (faible, moyen, fort), toujours accompagnées du nombre d'entretiens.</p>
+<div class="retiens"><span class="k">La règle</span>Pas de pastille sans nombre d'entretiens à côté. Sinon, c'est une intuition avec un autocollant.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>chaque groupe porte une pastille et un nombre d'entretiens, et tu sais quelle hypothèse tester au prochain entretien.</div>
+<div class="more"><span class="k">Pour aller plus loin : peser plus finement</span>
+<p>À partir du deuxième tour, tu peux peser autre chose que les groupes : une relation, un pouvoir de décision.</p>
+<div class="tw"><table>
+<thead><tr><th>Ce que tu mesures</th><th>La question à se poser</th><th>Chez Léa</th></tr></thead>
+<tbody>
+<tr><td><strong>La taille du groupe</strong></td><td>Combien sont-ils ?</td><td>Les cantines sont nombreuses et se ressemblent</td></tr>
+<tr><td><strong>L'intensité du problème</strong></td><td>Combien ça leur coûte, et à quelle fréquence ?</td><td>Des pertes chaque semaine, sur des marges de quelques centimes par repas</td></tr>
+<tr><td><strong>Le pouvoir de décision</strong></td><td>Qui a le budget et le droit de dire oui ?</td><td>Le chef souffre, mais l'économe décide</td></tr>
+<tr><td><strong>La fréquence d'une relation</strong></td><td>Se parlent-ils chaque jour, ou rarement ?</td><td>Chef et fournisseur chaque semaine ; l'AFSCA quelques fois par an</td></tr>
+<tr><td><strong>La confiance</strong></td><td>Combien d'entretiens le confirment ?</td><td>Cinq pour les cantines, aucun pour les dark kitchens</td></tr>
+</tbody></table></div>
+<p>La <strong>confiance</strong> est la mesure la plus utile : elle rend visibles les zones solides de la carte et celles qui restent à explorer.</p>
+<h4>Que tester en premier ?</h4>
+<p>Quand les hypothèses s'accumulent, range-les selon deux questions : est-elle importante, et est-elle déjà prouvée ?</p>
+<div class="quad">
+<div class="ql">Importante</div>
+<div class="q" style="background:var(--c);color:#fff"><b>À tester en priorité</b>Le chef peut-il décider seul d'acheter un outil ?</div>
+<div class="q tint"><b>Acquis : tu t'appuies dessus</b>Les cantines perdent sur les conditionnements (5 entretiens)</div>
+<div class="ql muted">Secondaire</div>
+<div class="q" style="border:1.5px dashed var(--muted)"><b>De côté pour l'instant</b>Les dark kitchens vivent le même problème</div>
+<div class="q" style="border:1.5px solid var(--line)"><b>À ne plus tester</b>Les chefs suivent déjà leur food cost</div>
+<div></div><div class="ql" style="text-align:center">Peu prouvée</div><div class="ql muted" style="text-align:center">Bien prouvée</div>
+</div>
+</div>
+</section>
+
+<!-- FICHE 5 -->
+<section class="fiche s5" id="fiche5">
+<div class="head"><span class="sticker">Fiche 5 sur 7</span>
+<div class="htop"><div class="num">5</div><h2>Trier : corriger, zoomer, mettre au frigo</h2></div>
+<div class="info"><div><b>Objectif</b>Choisir sans rien perdre</div><div><b>Durée</b>45 minutes, à chaque tour de boucle</div><div><b>Matériel</b>La carte, une boîte frigo, des fiches frigo</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="n" aria-current="step" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Au frigo</strong>, corrige <strong>Pour qui</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q on"></i><i class="c"></i><i class="k"></i><i class="f on"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : tu ne peux ni tout explorer ni tout construire. Trier, c'est choisir sans rien perdre.</p>
+<p class="relay"><b>Tu arrives avec</b> la carte pondérée et tous tes post-it <span aria-hidden="true">→</span> <b>tu repars avec</b> un découpage corrigé, un groupe prioritaire et un frigo.</p>
+<span class="rub">Comment faire</span>
+<h4>1. Corriger le découpage</h4>
+<p>Les entretiens font apparaître de nouvelles lignes de partage. Étale tes post-it sur une table et regroupe-les par familles, sans catégories décidées à l'avance. Les familles qui reviennent chez plusieurs personnes dessinent les nouveaux groupes ; celles qui n'apparaissent qu'une fois restent à confirmer.</p>
+<h4>2. Zoomer et dézoomer</h4>
+<p>Le bon niveau de détail dépend de la question que tu te poses à ce moment-là.</p>
+<div class="grid3">
+<div class="box tint small"><b class="disp" style="display:block;font-size:12px;margin-bottom:6px">Au départ</b>Un découpage grossier : « restaurateur → brasserie, cantine… »</div>
+<div class="box small" style="background:color-mix(in srgb,var(--c) 20%,var(--bg))"><b class="disp" style="display:block;font-size:12px;margin-bottom:6px">En cours</b>Tu descends : « le chef de cantine qui commande le jeudi »</div>
+<div class="box tint small"><b class="disp" style="display:block;font-size:12px;margin-bottom:6px">Pour décider</b>Tu remontes : quel groupe, quelle relation, quel obstacle ?</div>
+</div>
+<p>Détailler trop tôt revient à apprendre le subjonctif imparfait avant de savoir commander un café.</p>
+<h4>3. Mettre des pistes au frigo</h4>
+<p>Ne jette aucune piste : range-la au <strong>frigo</strong>, une boîte où chaque fiche porte au dos la condition pour la ressortir. À chaque séance, ouvre le frigo et vérifie si quelque chose doit en sortir.</p>
+<div class="tw"><table>
+<thead><tr><th>Motif</th><th>Nature</th><th>Ce qui peut la ressortir</th></tr></thead>
+<tbody>
+<tr><td><strong>Se concentrer</strong></td><td>Choix de priorité</td><td>Les priorités changent, le groupe principal est traité</td></tr>
+<tr><td><strong>Hypothèse déjà prouvée</strong></td><td>Piste validée</td><td>Un nouveau groupe où la preuve ne tient pas forcément</td></tr>
+<tr><td><strong>Quelqu'un d'autre le fait déjà</strong></td><td>Ce n'est pas à toi de le construire</td><td>Le partenaire devient trop cher, change ou disparaît</td></tr>
+</tbody></table></div>
+<p>Le troisième motif est le plus précieux, et le plus reposant : tu n'as pas à tout construire toi-même.</p>
+<div class="box tint" style="border:2px solid var(--c);margin:16px 0">
+<div class="disp" style="font-size:16px;font-weight:700;margin-bottom:12px">La fiche frigo</div>
+<div class="tw" style="margin:0"><table style="min-width:420px"><tbody>
+<tr><td><strong>Piste</strong></td><td>Récupération des données de ventes</td></tr>
+<tr><td><strong>Contexte</strong></td><td>Le logiciel de caisse expose déjà ces données</td></tr>
+<tr><td><strong>Motif</strong></td><td>Quelqu'un d'autre le fait déjà</td></tr>
+<tr><td><strong>Décision</strong></td><td>S'appuyer sur le logiciel de caisse</td></tr>
+<tr><td><strong>Paramètres suivis</strong></td><td>Ouverture de l'accès aux données, coût d'intégration</td></tr>
+<tr><td><strong>Condition de retour</strong></td><td>L'accès se ferme, ou son coût dépasse le seuil fixé</td></tr>
+<tr><td><strong>Confiance</strong></td><td>À compléter</td></tr>
+<tr><td><strong>Date de revue</strong></td><td>À compléter</td></tr>
+</tbody></table></div>
+<p class="time" style="margin:12px 0 0">Version courte pour débuter : trois lignes suffisent. Quelle piste, pourquoi au frigo, et quand la ressortir.</p>
+</div>
+<span class="rub">Chez Léa</span>
+<p>Léa étale tous ses post-it de cantine et les regroupe par ressemblance, sans catégorie décidée à l'avance. Deux familles apparaissent.</p>
+<div class="pgrp">Ceux qui comptent</div>
+<div class="pits"><div class="pit">« food cost »</div><div class="pit">« mon ratio matière »</div><div class="pit">« mes pertes de la semaine »</div></div>
+<div class="pgrp">Ceux qui regrettent</div>
+<div class="pits"><div class="pit">« des produits qu'on jette »</div><div class="pit">« ça me fait mal au cœur »</div><div class="pit">« on nourrit des enfants, quand même »</div></div>
+<div class="pgrp">Au frigo</div>
+<div class="pits"><div class="pit">« les ventes, c'est déjà dans la caisse »<small>quelqu'un d'autre le fait déjà</small></div></div>
+<p>La première famille a un rapport de gestionnaire au problème, la seconde un rapport éthique : ce sont deux groupes que Léa n'avait pas prévus, et son découpage change. Elle met au frigo la récupération des ventes, déjà servie par le logiciel de caisse, et les dark kitchens, trop marginales.</p>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f5a"><span>Étale tes post-it et regroupe-les par familles</span></label></li>
+<li><label><input type="checkbox" id="f5b"><span>Redessine ton découpage si de nouvelles familles apparaissent</span></label></li>
+<li><label><input type="checkbox" id="f5c"><span>Choisis le niveau de détail utile pour ta prochaine question</span></label></li>
+<li><label><input type="checkbox" id="f5d"><span>Mets au moins une piste au frigo, avec sa fiche de trois lignes</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Piste : […]. Au frigo parce que : […]. À ressortir si : […]. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Tes familles viennent des post-it, pas de catégories décidées à l'avance.</li>
+<li>Chaque piste au frigo a sa condition de retour.</li>
+<li>Tu peux dire en une phrase ce que tu as décidé de ne pas faire.</li>
+</ul>
+<p class="time">Environ 45 minutes.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-8">exercice 8 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Une piste au frigo n'est pas à la poubelle. Mais sans condition de retour écrite, elle y finira : tu ne sauras plus pourquoi tu l'avais écartée.</p>
+<div class="retiens"><span class="k">La règle</span>N'écarte rien sans écrire quand le ressortir.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>la carte est redessinée, et chaque piste écartée est au frigo avec sa condition de retour.</div>
+<div class="more"><span class="k">Pour aller plus loin</span><p>Mettre au frigo vaut aussi pour une solution : <a href="#annexe-b">l'annexe B</a> montre ce que l'iPod a laissé de côté en 2001, et ce qu'il a ressorti ensuite.</p>
+</div>
+</section>
+
+<!-- FICHE 6 -->
+<section class="fiche s6" id="fiche6">
+<div class="head"><span class="sticker">Fiche 6 sur 7</span>
+<div class="htop"><div class="num">6</div><h2>Vérifier : le test de reformulation</h2></div>
+<div class="info"><div><b>Objectif</b>S'assurer d'avoir compris comme eux</div><div><b>Durée</b>5 minutes en fin d'entretien</div><div><b>Matériel</b>Une phrase qui résume leur problème</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="d" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a class="n" aria-current="step" href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Leur problème</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v on"></i><i class="e"></i><i class="s"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : tu crois avoir compris. Eux seuls peuvent te le confirmer.</p>
+<p class="relay"><b>Tu arrives avec</b> le groupe prioritaire et ses mots <span aria-hidden="true">→</span> <b>tu repars avec</b> leur problème en une phrase, reconnu trois fois ; ou une correction à rapporter à l'étape 2.</p>
+<span class="rub">Comment faire</span>
+<p>C'est ici que ton problème supposé devient leur problème, ou pas. Décris le problème, tel que tu l'as entendu, à une personne déjà interrogée, avec ses mots à elle. Si elle répond « c'est exactement ça » ou complète la phrase, le langage est mûr. Si elle corrige ou nuance, remercie-la : elle vient de te montrer ce qui est encore mal posé sur ta carte.</p>
+<p><strong>Si le test échoue, retourne à l'étape 2 : c'est la boucle.</strong></p>
+<span class="rub">Chez Léa</span>
+<p>Le premier essai de Léa échoue, et c'est ce qui la fait avancer.</p>
+<div style="display:flex;flex-direction:column;gap:10px;margin:6px 0 14px">
+<div class="bub" style="border:1.5px dashed var(--muted);align-self:flex-start">« Votre problème, c'est que vous jetez trop parce que vos commandes sont mal calculées ? »</div>
+<div class="bub" style="background:var(--soft);align-self:flex-end">« Non. Mes commandes, je les calcule. Ce que je jette, c'est ce que le fournisseur m'oblige à prendre. »</div>
+</div>
+<p>Le chef la corrige sur trois points : « jeter » est son mot à elle, « mal calculées » est un jugement, et elle a oublié le fournisseur. Léa retourne à l'étape 2, fait raconter leur dernière livraison à deux autres chefs, et entend « les bidons » et « le lundi ». Elle réécrit sa phrase.</p>
+<div style="display:flex;flex-direction:column;gap:10px;margin:6px 0 14px">
+<div class="bub" style="background:var(--c);color:#fff;align-self:flex-start">« Votre problème, c'est de savoir le lundi combien commander pour la semaine, sans être coincé par les bidons du fournisseur ? »</div>
+<div class="bub" style="background:var(--soft);align-self:flex-end;font-weight:700">« C'est exactement ça. »</div>
+</div>
+<p>Chaque mot de cette phrase vient d'un post-it, entendu chez plusieurs chefs.</p>
+<div class="pits"><div class="pit">« le lundi, je commande pour la semaine »<small>4 chefs · « le lundi », « pour la semaine »</small></div><div class="pit">« je sais jamais combien commander »<small>3 chefs · « combien commander »</small></div><div class="pit">« on est coincés avec leurs formats »<small>2 chefs · « coincé »</small></div><div class="pit">« par bidons de 5 kg »<small>5 chefs · « les bidons du fournisseur »</small></div></div>
+<div class="saviez"><span class="k">Le saviez-vous ?</span>Une chaîne de restauration rapide voulait vendre plus de milkshakes. En observant ses clients, l'équipe du chercheur Clayton Christensen a découvert que beaucoup les achetaient le matin pour occuper un long trajet en voiture. Le vrai concurrent n'était pas un autre milkshake, mais la banane ou le bagel : il fallait reformuler le problème avec les mots des clients pour le voir.</div>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f6a"><span>Écris en une phrase le problème de ton audience, avec ses mots</span></label></li>
+<li><label><input type="checkbox" id="f6b"><span>Lis-la à la fin du prochain entretien, sans rien expliquer</span></label></li>
+<li><label><input type="checkbox" id="f6c"><span>Note la réaction : « c'est exactement ça », une correction, ou un silence</span></label></li>
+<li><label><input type="checkbox" id="f6d"><span>Si on te corrige, retourne à l'étape 2 avec la correction</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Votre problème, c'est que [qui], quand [moment], [ce qui coince] ? »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Chaque mot important a été entendu chez au moins deux personnes.</li>
+<li>La phrase décrit ce qui se passe dans leur vie, pas l'absence de ta solution.</li>
+<li>Elle ne contient aucun jugement.</li>
+</ul>
+<p class="time">Environ 5 minutes par entretien.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-9">exercice 9 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Un « oui, c'est intéressant » est la façon polie de dire non. Cherche le « c'est exactement ça » immédiat, ou la personne qui complète la phrase elle-même.</p>
+<div class="retiens"><span class="k">La règle</span>Lis ta phrase, puis tais-toi. Si on te corrige, tant mieux : tu viens d'apprendre quelque chose. Retourne écouter.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>trois personnes d'affilée répondent « c'est exactement ça » ou complètent la phrase.</div>
+</section>
+
+<!-- FICHE 7 -->
+<section class="fiche s7" id="fiche7">
+<div class="head"><span class="sticker">Fiche 7 sur 7</span>
+<div class="htop"><div class="num">7</div><h2>Obtenir un engagement, puis la solution</h2></div>
+<div class="info"><div><b>Objectif</b>Prouver qu'ils agiront, et le dire avec leurs mots</div><div><b>Durée</b>De quelques jours à quelques semaines</div><div><b>Matériel</b>Un test à la main, l'escalier de l'engagement</div></div>
+<div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="d" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a class="d" href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a class="n" aria-current="step" href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>L'engagement</strong> et <strong>La solution</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e on"></i><i class="s on"></i></div></div></div>
+</div>
+<p class="why">Pourquoi : « super idée » ne coûte rien. Un geste, si. Et une solution n'est adoptée que si elle parle leur langue.</p>
+<p class="relay"><b>Tu arrives avec</b> un problème reconnu par trois personnes <span aria-hidden="true">→</span> <b>tu repars avec</b> un geste qui leur coûte, puis la solution en une phrase.</p>
+<span class="rub">Comment faire</span>
+<p>Le test de reformulation prouve que tu as compris. Il ne prouve pas qu'ils lèveront le petit doigt. Avant de construire, cherche un engagement : un geste qui leur coûte du temps, de la réputation ou de l'argent. C'est l'escalier symétrique de celui de l'effort.</p>
+<h4>1. L'escalier de l'engagement</h4>
+<div class="stair">
+<div><div class="cap">« Tenez-moi au courant »</div><div class="bar" style="height:44px">0<small>rien</small></div></div>
+<div><div class="cap">Accepte un deuxième rendez-vous</div><div class="bar" style="height:74px">1<small>un peu de temps</small></div></div>
+<div><div class="cap">Présente un collègue ou le décideur</div><div class="bar" style="height:104px">2<small>sa réputation</small></div></div>
+<div><div class="cap"><strong>Utilise un service rendu à la main</strong></div><div class="bar on" style="height:134px">3<small>du temps et une habitude</small></div></div>
+<div><div class="cap">Précommande, acompte</div><div class="bar" style="height:164px">4<small>de l'argent</small></div></div>
+</div>
+<div class="axis"><span>simple politesse</span><span>intention prouvée</span></div>
+<h4>2. La phrase de solution</h4>
+<p>Une fois le geste obtenu, le langage récolté devient la matière première de la solution : noms des fonctionnalités, écrans, argumentaire. Une solution qui affiche « votre ratio matière cette semaine » est comprise immédiatement ; « réduisez votre gaspillage » oblige à traduire et porte un jugement.</p>
+<span class="rub">Chez Léa</span>
+<p>Léa propose un test à la main : chaque lundi, elle envoie elle-même au chef de cantine une estimation des quantités à commander, calculée sur un tableur, avant d'écrire la moindre ligne de code. Le premier chef à qui elle le propose répond « tenez-moi au courant » : marche 0, elle n'insiste pas. Le deuxième accepte et lui envoie ses chiffres de la semaine : c'est un engagement de marche 3.</p>
+<p>Sa phrase de solution : « Chaque lundi, la quantité à commander, calculée sur vos ventes et vos formats. » Chaque mot vient d'un entretien.</p>
+<div class="saviez"><span class="k">Le saviez-vous ?</span>À ses débuts, Zappos n'avait aucun stock. Son fondateur, Nick Swinmurn, photographiait les chaussures dans un magasin et les mettait en ligne ; quand une commande arrivait, il allait les acheter au prix fort pour les expédier. Un test à la main avant d'investir dans un entrepôt.</div>
+<span class="rub">À toi de jouer</span>
+<ul class="chk">
+<li><label><input type="checkbox" id="f7a"><span>Propose à une personne un test à la main : rendre le service toi-même, sans rien construire</span></label></li>
+<li><label><input type="checkbox" id="f7b"><span>Note le geste obtenu et sa marche sur l'escalier de l'engagement</span></label></li>
+<li><label><input type="checkbox" id="f7c"><span>Écris ta solution en une phrase, uniquement avec des mots entendus en entretien</span></label></li>
+<li><label><input type="checkbox" id="f7d"><span>Lis-la à quelqu'un de l'audience : se reconnaît-il ?</span></label></li>
+</ul>
+<p><strong>Le gabarit.</strong> « Pendant [combien de temps], je [fais quoi à la main] pour [qui]. Le geste que j'attends : [lequel]. » Puis : « [Quand], [ce qu'ils obtiennent], [avec leurs mots]. »</p>
+<p style="margin-bottom:6px"><strong>C'est bon si…</strong></p>
+<ul>
+<li>Le geste demandé coûte quelque chose à la personne : du temps, sa réputation ou de l'argent.</li>
+<li>Tu peux rendre le service sans rien construire.</li>
+<li>Ta phrase de solution ne contient aucun mot que tu as inventé.</li>
+</ul>
+<p class="time">Quelques jours à quelques semaines pour le test, 15 minutes pour la phrase.</p>
+<p class="time">Pour t'exercer sur le cas de Tom : <a href="#exo-10">exercice 10 de l'annexe A</a>.</p>
+<p class="warn"><strong>Attention.</strong> Un « tenez-moi au courant » n'est pas un engagement : c'est un au revoir. Et n'invente pas de jargon : dis « savoir le lundi combien commander », pas « tableau de pilotage prédictif ».</p>
+<div class="retiens"><span class="k">La règle</span>Cherche un geste qui leur coûte, puis dis ta solution avec leurs mots.</div>
+<div class="valid"><span class="k">Étape validée quand…</span>au moins une personne a fait un geste de marche 3 ou 4, et la solution se décrit en une phrase avec leurs mots.</div>
+<div class="more"><span class="k">Pour aller plus loin</span><p style="margin:0">La solution n'est pas une rupture avec la découverte : c'est sa dernière brique, le moment où le langage partagé décrit une expérience que l'audience reconnaît comme la sienne. Le domaine forme alors une sorte de grammaire dans laquelle la solution s'écrit.</p></div>
+</section>
+
+<section class="part" id="resultat" style="margin-top:96px">
+<span class="sticker">Partie 3 · Le résultat</span>
+<h2>Et si ça ne converge pas ?</h2>
+<p>La boucle ne finit pas toujours par « c'est exactement ça ». Tant mieux : découvrir en trois semaines qu'une piste ne mène nulle part coûte beaucoup moins cher que de le découvrir en six mois. Demande à Léa.</p>
+<div class="tw"><table>
+<thead><tr><th>Ce que tu observes</th><th>Ce que ça signale</th><th>Ce que tu fais</th></tr></thead>
+<tbody>
+<tr><td>Après plusieurs tours, le test de reformulation échoue toujours</td><td>Le problème est mal posé, ou diffère d'une personne à l'autre</td><td><strong>Revenir à l'étape 1</strong> et redécouper plus finement</td></tr>
+<tr><td>Personne ne dépasse la marche 1 de l'escalier de l'effort</td><td>Le problème n'est pas assez fort dans ce groupe</td><td><strong>Sortir un autre groupe</strong> du frigo</td></tr>
+<tr><td>Le problème est réel, mais personne ne s'engage</td><td>Celui qui souffre n'est pas celui qui décide ou qui paie</td><td><strong>Revenir à la carte</strong> et interroger le décideur</td></tr>
+<tr><td>Un autre problème revient sans cesse</td><td>L'audience montre son vrai problème</td><td><strong>Changer de problème</strong> : c'est un pivot</td></tr>
+<tr><td>Aucun groupe ne montre de problème réel</td><td>L'idée ne répond pas à un vrai besoin</td><td><strong>Mettre l'idée entière au frigo</strong>, avec sa fiche</td></tr>
+</tbody></table></div>
+<p><strong>Chez Léa :</strong> si les cantines étaient restées à la marche 1, elle aurait ressorti les brasseries du frigo avant de renoncer.</p>
+
+<h3>Le canvas de découverte</h3>
+<p>Au bout de la recette, tout tient sur une page. L'espace suit la recette : en haut, leurs mots ; à gauche, pour qui ; au centre, la carte ; à droite, ce qui compte et le frigo ; en bas, la preuve. Chaque case porte ses preuves.</p>
+<p>Léa a mené douze entretiens en trois tours : cinq en cantine ; puis trois en brasserie et deux en gastronomique, pour comparer ; puis deux autres en cantine, après avoir été corrigée au test de reformulation.</p>
+<div class="disp" style="font-size:14px;font-weight:700;margin:20px 0 10px">Le canvas de Léa</div>
+<div class="cv">
+<div class="cell s2" style="grid-column:1 / 4"><b>Leurs mots</b>« food cost » · « pertes » · « ratio matière » · « les bidons de 5 kg » · « le lundi, je commande »<em>preuves : 7 entretiens en cantine</em></div>
+<div class="cell s1" style="grid-row:span 2"><b>Pour qui</b>Groupes : cantines, brasseries, gastronomiques, dark kitchens<br><br><strong>Choisi : chefs de cantine</strong><em>preuves : 12 entretiens, dont 7 en cantine</em></div>
+<div class="cell s3" style="grid-row:span 2"><b>La carte</b>Souffre : le chef de cantine<br>Décide : l'économe<br>Paie : la commune<br>Coince : les bidons de 5 kg<br>Règles et outils : AFSCA, tableur, prix<br>Moment : la commande du lundi<em>preuves : 7 entretiens en cantine, décideur pas encore vu</em></div>
+<div class="cell s4"><b>Ce qui compte</b>Problème fort : marche 2<br>Tester : le chef décide-t-il ?<em>preuves : 7 entretiens en cantine</em></div>
+<div class="cell s5"><b>Au frigo</b>Dark kitchens<br>Ventes : déjà dans la caisse<em>condition de retour notée</em></div>
+<div class="cell s6"><b>Leur problème</b>« Savoir le lundi combien commander, sans être coincé par les bidons »<em>preuves : 3 « c'est exactement ça », après une première version corrigée</em></div>
+<div class="cell s7"><b>L'engagement</b>Test à la main accepté : une estimation chaque lundi<em>preuves : marche 3</em></div>
+<div class="cell s7" style="background:color-mix(in srgb,var(--c) 18%,var(--bg));border-width:3px"><b>La solution</b>« Chaque lundi, la quantité à commander, calculée sur vos ventes et vos formats »</div>
+</div>
+<p style="margin-top:18px"><strong>Comment l'utiliser.</strong> Imprimé en A3, le canvas est le plan de travail sur lequel tu poses tes post-it à chaque tour de boucle. Une seule règle : pas de post-it sans un entretien derrière. Il ne remplace pas la recette, il en garde la trace.</p>
+<p><strong>Et ensuite ?</strong> Le canvas de découverte se remplit avant le Lean Canvas ou le Business Model Canvas. Il en alimente les premières cases avec des preuves : « pour qui » devient le segment de clientèle, « leur problème » devient le problème, et « la solution » nourrit la proposition de valeur.</p>
+
+<h3>Ce que la découverte a changé pour Léa</h3>
+<div class="tw"><table>
+<thead><tr><th></th><th>Avant</th><th>Après trois tours de boucle</th></tr></thead>
+<tbody>
+<tr><td><strong>Thématique</strong></td><td>Les commandes et les stocks en restauration</td><td>La même</td></tr>
+<tr><td><strong>Audience</strong></td><td>« Les restaurateurs »</td><td>Chefs de cantine collective, puis brasseries</td></tr>
+<tr><td><strong>Mot utilisé</strong></td><td>Gaspillage</td><td>Food cost, ratio matière, pertes</td></tr>
+<tr><td><strong>Problème</strong></td><td>Supposé : « ils gaspillent trop »</td><td>Entendu : savoir le lundi combien commander, sans être coincé par les bidons</td></tr>
+<tr><td><strong>Solution</strong></td><td>Une app anti-gaspi</td><td>Savoir le lundi combien commander pour la semaine</td></tr>
+<tr><td><strong>Au frigo</strong></td><td>Rien</td><td>Dark kitchens ; récupération des ventes, servie par la caisse</td></tr>
+</tbody></table></div>
+<h3 id="retenir">Les sept règles, d'un coup d'œil</h3>
+<p>Sept étapes, sept règles. Le reste, ce sont des gens à rencontrer : va leur parler.</p>
+<div>
+<div class="rt s1"><div class="n">1</div><div class="t">Découper</div><div>Choisis un groupe précis avant de parler à qui que ce soit. Tes entretiens corrigeront ton découpage.</div></div>
+<div class="rt s2"><div class="n">2</div><div class="t">Écouter</div><div>Fais raconter, puis repère. Ce qu'ils ont fait compte. Ce qu'ils feraient « sûrement » ne compte pas.</div></div>
+<div class="rt s3"><div class="n">3</div><div class="t">Relier</div><div>Ne dessine que ce que tu as entendu. Celui qui souffre n'est souvent ni celui qui décide, ni celui qui paie.</div></div>
+<div class="rt s4"><div class="n">4</div><div class="t">Pondérer</div><div>Pas de pastille sans nombre d'entretiens à côté. Sinon, c'est une intuition avec un autocollant.</div></div>
+<div class="rt s5"><div class="n">5</div><div class="t">Trier</div><div>N'écarte rien sans écrire quand le ressortir.</div></div>
+<div class="rt s6"><div class="n">6</div><div class="t">Vérifier</div><div>Lis ta phrase, puis tais-toi. Si on te corrige, tant mieux : tu viens d'apprendre quelque chose. Retourne écouter.</div></div>
+<div class="rt s7"><div class="n">7</div><div class="t">Engager</div><div>Cherche un geste qui leur coûte, puis dis ta solution avec leurs mots.</div></div>
+</div>
+</section>
+
+
+<section class="part" id="annexes" style="margin-top:96px">
+<span class="sticker">Partie 4 · Annexes</span>
+<div class="s2" id="annexe-a">
+<h2>Annexe A · La boîte à outils de l'entretien</h2>
+<p>À rouvrir avant chaque entretien. Elle complète les fiches 1 et 2 : où trouver des personnes à interroger, comment obtenir le rendez-vous, quoi dire à quel moment, quoi faire quand ça dérape. Elle réunit aussi les exercices de toutes les fiches.</p>
+<h3 id="trouver">1. Trouver cinq personnes</h3>
+<p>C'est le premier blocage, et il est surtout dans ta tête : personne n'a jamais été blessé par une demande de conseil. La règle : <strong>ton premier contact n'a pas besoin d'être le bon</strong>. Il sert à être recommandé vers d'autres personnes, souvent plus concernées que lui. Tu avances par rebonds.</p>
+<p style="margin-bottom:6px"><strong>Rebondir à chaque contact.</strong> Termine chaque échange, même un refus, par trois demandes.</p>
+<ul>
+<li>« À qui d'autre devrais-je parler ? »</li>
+<li>« Qui vit ça encore plus que vous ? » C'est ainsi que tu arrives aux personnes les plus concernées, puis à celles qui décident ou qui paient.</li>
+<li>« Je peux dire que je viens de votre part ? » Une recommandation ouvre bien plus de portes qu'un message à un inconnu.</li>
+</ul>
+<p>Un bon entretien en amène un ou deux autres. Il te faut donc surtout un premier contact, et voici trois façons de l'obtenir, de la plus facile à la plus difficile.</p>
+<div class="tw"><table>
+<thead><tr><th>Le point de départ</th><th>Comment faire</th></tr></thead>
+<tbody>
+<tr><td><strong>Une présentation</strong></td><td>Tes proches ne sont pas à interroger, mais ils connaissent du monde. Demande-leur : « Connais-tu quelqu'un qui… ? », et donne-leur un message à transférer.</td></tr>
+<tr><td><strong>Là où ils sont déjà</strong></td><td>Un lieu, un salon, une association, une fédération, un groupe en ligne. Va sur place à une heure creuse, ou demande à la personne qui anime le groupe de relayer ton message.</td></tr>
+<tr><td><strong>Le message à un inconnu</strong></td><td>E-mail, réseau professionnel, téléphone. C'est le chemin qui rend le moins : attends-toi à beaucoup de silences, et ne les prends pas pour toi.</td></tr>
+</tbody></table></div>
+<p>Le message à transférer, pour une présentation :</p>
+<div class="msg">« Bonjour, une amie étudiante, Léa, cherche à comprendre comment les cantines organisent leurs commandes. Elle n'a rien à vendre. Tu veux bien que je lui donne ton contact pour un échange d'une demi-heure ? »</div>
+<p>Le message après une recommandation :</p>
+<div class="msg">« Bonjour, je vous écris de la part de [prénom], chef de la cantine de [lieu], qui m'a conseillé de vous parler. Je cherche à comprendre comment les cantines organisent leurs commandes, et je n'ai rien à vendre. Auriez-vous une demi-heure cette semaine ? »</div>
+<p style="margin-bottom:6px"><strong>Six règles pour obtenir un oui</strong></p>
+<ul>
+<li>Contacte deux à trois fois plus de personnes que tu ne veux en rencontrer.</li>
+<li>Demande une demi-heure, pas plus, et propose deux créneaux.</li>
+<li>Va chez eux si tu peux : tu verras leurs outils, leurs tableaux, leurs astuces.</li>
+<li>N'offre ni argent ni cadeau : quelqu'un que le sujet touche accepte d'en parler. Propose plutôt de partager ce que tu auras appris.</li>
+<li>Relance une seule fois, après une semaine.</li>
+<li>Tiens une liste : le profil, le chemin, la date du message, la réponse. C'est elle qui te dit quel chemin fonctionne.</li>
+</ul>
+<p><strong>Chez Léa.</strong> Léa ne connaît aucun chef de cantine. Sa tante, institutrice, la présente au chef de la cantine de son école. Lui jette peu, mais il la recommande à une cheffe qui gère trois cantines et « passe ses lundis à commander ». Cette cheffe lui donne deux autres noms. Quatre entretiens sur cinq viennent ainsi d'une recommandation ; le cinquième, d'un message relayé par une association de cuisiniers de collectivité. Ses trois messages à des inconnus sont restés sans réponse.</p>
+<h3>2. Le message et le déroulé, minute par minute</h3>
+<p>Pour obtenir le rendez-vous, un message court suffit. Il dit qui tu es, ce que tu cherches à comprendre (la thématique, pas le problème) et que tu n'as rien à vendre.</p>
+<div class="msg">« Bonjour, je suis étudiante et je cherche à comprendre comment les cantines organisent leurs commandes. Je n'ai rien à vendre. Auriez-vous une demi-heure cette semaine pour me raconter comment vous faites ? »</div>
+<div class="tw"><table>
+<thead><tr><th>Minutes</th><th>Ce que tu fais</th><th>Ce que tu dis</th></tr></thead>
+<tbody>
+<tr><td><strong>0 à 2</strong></td><td>Poser le cadre</td><td>« Merci de me recevoir. Je n'ai rien à vendre : je cherche à comprendre comment vous travaillez. Je peux prendre des notes ? »</td></tr>
+<tr><td><strong>2 à 5</strong></td><td>Situer la personne</td><td>« Depuis quand travaillez-vous ici ? Combien de repas par jour ? »</td></tr>
+<tr><td><strong>5 à 20</strong></td><td>Faire raconter</td><td>Ta question d'ouverture, puis « et ensuite ? ». Tu parles le moins possible.</td></tr>
+<tr><td><strong>20 à 27</strong></td><td>Creuser les signes entendus</td><td>« Vous disiez que… : racontez-moi la dernière fois. » « Qu'avez-vous déjà essayé ? » « Combien ça vous a coûté ? »</td></tr>
+<tr><td><strong>27 à 30</strong></td><td>Clore</td><td>« À qui d'autre devrais-je parler ? » « Je peux vous rappeler dans deux semaines pour vérifier que j'ai bien compris ? »</td></tr>
+<tr><td><strong>Dans l'heure</strong></td><td>Relire tes notes</td><td>Rien : tu complètes tes post-it (fiche 2).</td></tr>
+</tbody></table></div>
+<h3>3. Quand ça se passe mal</h3>
+<p>Le principal obstacle n'est pas la méthode, c'est l'attachement à ton idée et la peur de déranger. Voici ce qui arrive le plus souvent, et quoi faire.</p>
+<div class="tw"><table>
+<thead><tr><th>Ce qui arrive</th><th>Ce que tu fais, ou ce que tu dis</th></tr></thead>
+<tbody>
+<tr><td><strong>Elle te demande « c'est quoi, ton idée ? »</strong></td><td>« Je vous la raconte volontiers à la fin. Avant, j'aimerais comprendre comment vous faites, sans vous influencer. »</td></tr>
+<tr><td><strong>Elle te complimente</strong> (« super idée ! »)</td><td>Un compliment ne prouve rien. Reviens au passé : « La dernière fois que c'est arrivé, qu'avez-vous fait ? »</td></tr>
+<tr><td><strong>Elle reste dans les généralités</strong> (« en général », « d'habitude »)</td><td>Demande un épisode : « Et la dernière fois, précisément, c'était quand ? »</td></tr>
+<tr><td><strong>Elle répond par oui ou par non</strong></td><td>Ta question était fermée. Reprends par « Racontez-moi… » ou « Comment… ».</td></tr>
+<tr><td><strong>Tu t'entends parler de ta solution</strong></td><td>Arrête-toi : l'entretien devient une démo. Relis ta liste de mots interdits avant chaque entretien.</td></tr>
+<tr><td><strong>Tu n'entends que ce qui t'arrange</strong></td><td>Cherche ce qui contredit ta carte, pas ce qui la confirme. Note aussi ce qui te dérange.</td></tr>
+<tr><td><strong>Tu n'oses pas appeler, ou personne ne répond</strong></td><td>Tu demandes un conseil, tu ne vends rien : les gens aiment raconter leur métier. Raccourcis ton message, change de canal, et demande à chaque personne rencontrée à qui d'autre parler.</td></tr>
+<tr><td><strong>Tu n'arrives pas à noter en écoutant</strong></td><td>Venez à deux, ou demande la permission d'enregistrer. Sinon, note seulement les mots qui frappent et complète dans l'heure.</td></tr>
+</tbody></table></div>
+<h3>4. Les exercices : un par fiche</h3>
+<p>Presque tous portent sur Tom, 21 ans, qui veut créer une app pour partager les dépenses de sa colocation (partie 1). À toi d'appliquer la méthode à son cas. Réponds avant d'ouvrir le corrigé.</p>
+<div class="exo" id="exo-1"><strong>Exercice 1 (fiche 1). Le point de départ de Tom, et son découpage</strong>
+<p style="margin:8px 0 0">Tom veut « une app pour partager les dépenses » : c'est une solution. Réécris son point de départ : sa thématique, son audience, son problème supposé. Puis découpe : « les étudiants en colocation » est trop large. Propose trois ou quatre groupes, selon une différence visible de l'extérieur, et choisis celui que Tom devrait interroger en premier.</p>
+<details class="cor"><summary>Voir le corrigé</summary><p style="margin:8px 0 0">Son point de départ : la thématique, l'argent en colocation ; l'audience, les étudiants en colocation ; le problème supposé, « partager les dépenses est compliqué ». Pour le découpage, par exemple : les petites colocs entre amis, les grandes colocs de cinq personnes et plus, les colocs entre inconnus passées par une agence, les kots communautaires. Tom commence par les grandes colocs entre inconnus : les tensions d'argent y sont les plus fréquentes, et elles sont faciles à trouver. D'autres découpages sont possibles, tant qu'ils ne reposent pas sur sa solution (« ceux qui utiliseraient mon app »).</p></details></div>
+<div class="exo" id="exo-2"><strong>Exercice 2 (fiche 2). L'entretien raté de Léa</strong>
+<p style="margin:8px 0 0">Voici le premier entretien de Léa avec un chef de cantine, avant qu'elle apprenne à faire raconter. Pour chaque réplique, dis ce qui ne va pas.</p>
+<div class="dlg bad plain"><div class="dh">Le premier entretien de Léa</div>
+<div class="ln"><b>Léa</b><p>« Je développe une app contre le gaspillage en restauration. Vous avez un problème de gaspillage ? »</p></div>
+<div class="ln"><b>Chef</b><p>« Ah, c'est bien, ça. Mais ici, on fait attention. »</p></div>
+<div class="ln"><b>Léa</b><p>« Mais si un outil vous disait quoi commander, vous l'utiliseriez ? »</p></div>
+<div class="ln"><b>Chef</b><p>« Oui, pourquoi pas, ça pourrait être utile. »</p></div>
+<div class="ln"><b>Léa</b><p>« Super ! Et vous paieriez combien ? »</p></div>
+</div>
+<details class="cor"><summary>Voir le corrigé</summary><ol><li><strong>Léa.</strong> Elle annonce sa solution et nomme le problème. Le chef sait déjà ce qu'elle veut entendre.</li><li><strong>Chef.</strong> Un compliment, puis une défense. Aucun fait.</li><li><strong>Léa.</strong> Une question sur le futur, qui souffle la réponse.</li><li><strong>Chef.</strong> Une intention polie. Elle ne lui coûte rien et ne prouve rien.</li><li><strong>Léa.</strong> Encore le futur. Elle repartira avec un chiffre inventé.</li></ol><p style="margin:8px 0 0">Ce que Léa note : « intéressé, prêt à payer ». Ce qu'elle a appris : rien.</p></details></div>
+<div class="exo" id="exo-3"><strong>Exercice 3 (fiche 2). Bonne ou mauvaise question d'ouverture ?</strong>
+<ol>
+<li>« Est-ce que les comptes de la coloc vous posent problème ? »</li>
+<li>« Racontez-moi comment vous avez payé la dernière facture d'internet. »</li>
+<li>« Vous utiliseriez une app qui calcule les parts de chacun ? »</li>
+<li>« Vous préférez un tableau ou une appli ? »</li>
+<li>« Qu'avez-vous déjà essayé pour suivre qui doit quoi ? »</li>
+</ol>
+<details class="cor"><summary>Voir le corrigé</summary><ol>
+<li><strong>Mauvaise.</strong> Elle nomme le problème et appelle un oui ou un non.</li>
+<li><strong>Bonne.</strong> Une pratique, au passé, sur un épisode précis.</li>
+<li><strong>Mauvaise.</strong> Le futur, et ta solution.</li>
+<li><strong>Mauvaise.</strong> Elle propose les réponses.</li>
+<li><strong>Bonne comme relance, mauvaise comme ouverture.</strong> Elle suppose le problème : ne la pose qu'après que la personne a parlé elle-même de ce suivi.</li>
+</ol></details></div>
+<div class="exo" id="exo-4"><strong>Exercice 4 (fiche 2). Un fait, une intention, une habitude ou un compliment ?</strong>
+<ol>
+<li>« J'ai avancé 240 euros en janvier. »</li>
+<li>« Franchement, je paierais pour ça. »</li>
+<li>« D'habitude, c'est moi qui relance. »</li>
+<li>« Ton projet est top. »</li>
+<li>« J'ai installé Tricount, ils ne l'ont jamais ouvert. »</li>
+</ol>
+<details class="cor"><summary>Voir le corrigé</summary><ol>
+<li><strong>Un fait</strong>, daté et chiffré : c'est un coût.</li>
+<li><strong>Une intention.</strong> Elle ne prouve rien.</li>
+<li><strong>Une habitude.</strong> Demande la dernière fois, précisément.</li>
+<li><strong>Un compliment.</strong> À ne pas noter comme une preuve.</li>
+<li><strong>Un fait</strong> : une tentative pour s'en sortir.</li>
+</ol></details></div>
+<div class="exo" id="exo-5"><strong>Exercice 5 (fiche 2). Quelle marche sur l'escalier de l'effort ?</strong>
+<ol>
+<li>« Ça me soûle, mais bon, c'est comme ça. »</li>
+<li>« On a un tableau sur le frigo. »</li>
+<li>« J'ai testé deux applis et demandé à d'autres kots comment ils font. »</li>
+<li>« On paie quelqu'un dix euros par mois pour tenir les comptes. »</li>
+<li>« J'ai avancé 240 euros et j'attends toujours. »</li>
+</ol>
+<details class="cor"><summary>Voir le corrigé</summary><ol>
+<li><strong>Marche 1</strong> : une plainte, sans rien faire.</li>
+<li><strong>Marche 2</strong> : un bricolage.</li>
+<li><strong>Marche 3</strong> : elle a cherché.</li>
+<li><strong>Marche 4</strong> : ils ont payé.</li>
+<li><strong>Aucune marche pour l'instant.</strong> C'est un coût, pas une tentative : il mesure le problème, mais ne dit pas ce qu'elle a fait pour s'en sortir. À demander.</li>
+</ol></details></div>
+<div class="exo" id="exo-6"><strong>Exercice 6 (fiche 3). La carte de Tom</strong>
+<p style="margin:8px 0 0">Tom a entendu : « c'est toujours moi qui avance », « le proprio veut un seul nom sur la facture », « on a un tableau sur le frigo », « ça pète quand la facture d'énergie arrive ». Qui souffre ? Qui décide ? Qu'est-ce qui pèse sans être une personne ? Quel est le moment déclencheur ?</p>
+<details class="cor"><summary>Voir le corrigé</summary><p style="margin:8px 0 0">Le colocataire qui avance l'argent souffre. Le propriétaire décide : il impose un seul payeur pour les charges. Ce qui pèse sans être une personne : le tableau sur le frigo, le groupe de messagerie et la facture elle-même. Le moment déclencheur est l'arrivée de la facture d'énergie. Qui paie au bout du compte reste à vérifier : aucun des colocataires qui doivent rembourser n'a encore été interrogé.</p></details></div>
+<div class="exo" id="exo-7"><strong>Exercice 7 (fiche 4). Les pastilles de Tom</strong>
+<p style="margin:8px 0 0">Tom a six entretiens en grandes colocs : quatre personnes ont bricolé un tableau, deux ont avancé plus de 200 euros. Il a deux entretiens en colocs entre amis (« on s'arrange »), et aucun en kot communautaire. Quelle pastille pour chaque groupe ?</p>
+<details class="cor"><summary>Voir le corrigé</summary><p style="margin:8px 0 0">Grande pastille pour les grandes colocs, avec « 6 entretiens » à côté. Petite pastille pour les colocs entre amis, avec « 2 entretiens ». Pas de pastille pour les kots communautaires : des pointillés, puisque personne n'a été interrogé.</p></details></div>
+<div class="exo" id="exo-8"><strong>Exercice 8 (fiche 5). Le frigo de Tom</strong>
+<p style="margin:8px 0 0">En regroupant ses post-it, Tom voit deux familles : les courses (« on s'en fout ») et les grosses factures (« j'attends toujours »). Il apprend aussi que les applications bancaires remboursent déjà en un clic. Que garde-t-il ? Que met-il au frigo, et avec quelle condition de retour ?</p>
+<details class="cor"><summary>Voir le corrigé</summary><p style="margin:8px 0 0">Il garde les grosses factures partagées : c'est le vrai sujet. Au frigo : les courses et les colocs entre amis (à ressortir si les grandes colocs ne mènent nulle part), et le remboursement instantané, déjà servi par les applications bancaires (à ressortir si elles deviennent payantes ou ne conviennent plus).</p></details></div>
+<div class="exo" id="exo-9"><strong>Exercice 9 (fiche 6). La phrase de Tom</strong>
+<p style="margin:8px 0 0">Laquelle de ces phrases Tom peut-il lire à une colocataire déjà interrogée ?</p>
+<ol>
+<li>« Votre problème, c'est qu'il n'existe pas d'appli simple pour partager les dépenses ? »</li>
+<li>« Votre problème, c'est que vos colocs ne sont pas sérieux avec l'argent ? »</li>
+<li>« Votre problème, c'est que celui qui reçoit la facture d'énergie avance l'argent et doit courir après les autres pendant des semaines ? »</li>
+</ol>
+<details class="cor"><summary>Voir le corrigé</summary><ol>
+<li><strong>Non.</strong> Elle décrit l'absence d'une solution, pas ce qui se passe dans leur vie.</li>
+<li><strong>Non.</strong> C'est un jugement, avec les mots de Tom.</li>
+<li><strong>Oui.</strong> Qui, quand, ce qui coince, avec des mots entendus. La colocataire répond « Oui, et c'est toujours moi » : elle complète la phrase, ce qui compte comme une reconnaissance.</li>
+</ol></details></div>
+<div class="exo" id="exo-10"><strong>Exercice 10 (fiche 7). Les gestes obtenus par Tom</strong>
+<p style="margin:8px 0 0">Place chaque réaction sur l'escalier de l'engagement.</p>
+<ol>
+<li>« Tiens-moi au courant ! »</li>
+<li>« Je te présente la coloc d'en face, c'est elle qui gère leurs comptes. »</li>
+<li>Elle laisse Tom calculer les parts et envoyer les rappels pendant deux mois.</li>
+<li>Elle propose de payer pour qu'il continue.</li>
+</ol>
+<details class="cor"><summary>Voir le corrigé</summary><ol>
+<li><strong>Marche 0</strong> : de la politesse.</li>
+<li><strong>Marche 2</strong> : elle engage sa réputation.</li>
+<li><strong>Marche 3</strong> : elle utilise un service rendu à la main.</li>
+<li><strong>Marche 4</strong> : de l'argent.</li>
+</ol></details></div>
+</div>
+<div class="s1" id="annexe-b" style="margin-top:72px">
+<h2>Annexe B · Un cas relu avec la méthode : l'iPod</h2>
+<p>L'iPod n'est pas un exemple de découverte : c'est un produit connu, relu après coup avec les outils du manuel. Il montre, du côté de la solution, ce que Léa fait du côté du problème : découper, choisir peu, mettre le reste au frigo.</p>
+<div class="retiens"><span class="k">Attention au recul</span>Décomposer l'iPod vingt ans plus tard, quand on connaît la fin, est facile : c'est le biais du survivant. Pour sa propre idée, l'arbre est d'abord faux, et c'est normal : c'est la boucle qui le corrige.</div>
+<h3>1. Découper une promesse</h3>
+<p>Un slogan est du langage compressé : le décomposer permet de retrouver le découpage qu'il contient. Prenons « Listen to music anywhere », qui résume ce que l'iPod promettait. Le slogan du lancement en 2001, « 1,000 songs in your pocket », se décompose d'ailleurs dans le même arbre.</p>
+<div class="disp" style="font-size:15px;font-weight:700;margin-top:22px">Ce que contient la promesse, mot par mot</div>
+<div class="tree s1">
+<div class="troot">Listen to music anywhere</div>
+<div class="tbs">
+<div class="tb"><div class="tbn">Listen<br><small style="font-weight:500">écouter</small></div><div class="leaves">
+<div class="leaf dim"><span class="dq">Qui choisit ?</span><span class="val on">moi</span><span class="val">le hasard</span><span class="val">quelqu'un d'autre (radio, ami)</span></div>
+<div class="leaf dim"><span class="dq">Quoi ?</span><span class="val">un titre</span><span class="val">un album</span><span class="val on">une sélection</span><span class="val">un flux continu</span></div>
+<div class="leaf dim"><span class="dq">Avec qui ?</span><span class="val on">seul</span><span class="val">à plusieurs</span></div>
+<div class="leaf dim"><span class="dq">Comment ?</span><span class="val on">au casque</span><span class="val">sur des enceintes</span></div>
+</div></div>
+<div class="tb"><div class="tbn">Music<br><small style="font-weight:500">musique</small></div><div class="leaves">
+<div class="leaf dim"><span class="dq">D'où vient-elle ?</span><span class="val on">mes CD</span><span class="val">achetée</span><span class="val">la radio</span><span class="val">copiée</span><span class="val">enregistrée</span></div>
+<div class="leaf dim"><span class="dq">Combien ?</span><span class="val">quelques titres</span><span class="val on">toute ma bibliothèque</span></div>
+<div class="leaf dim"><span class="dq">Rangée comment ?</span><span class="val on">par artiste</span><span class="val on">par album</span><span class="val">par genre</span><span class="val">par humeur</span></div>
+</div></div>
+<div class="tb"><div class="tbn">Anywhere<br><small style="font-weight:500">partout</small></div><div class="leaves">
+<div class="leaf dim"><span class="dq">En mouvement ?</span><span class="val on">marcher</span><span class="val">courir</span><span class="val on">transports</span><span class="val">voiture</span></div>
+<div class="leaf dim"><span class="dq">Lieu fixe ?</span><span class="val">maison</span><span class="val">bureau</span><span class="val">salle de sport</span></div>
+<div class="leaf dim"><span class="dq">Contraintes ?</span><span class="val on">tenir en poche</span><span class="val">autonomie</span><span class="val on">une seule main</span><span class="val">sans réseau</span></div>
+</div></div>
+</div>
+</div>
+<div class="legend s1"><span><u>souligné</u> : les valeurs que l'iPod a choisies en 2001</span></div>
+<p>Chaque mot clé se découpe en quelques questions simples : qui choisit, d'où vient la musique, où l'écoute-t-on. Chaque question se découpe à son tour en valeurs possibles. Cet arbre ne parle pas encore de produit : il décrit tout ce que la promesse peut couvrir, avec des mots que tout le monde comprend.</p>
+<p>Vient ensuite le choix des branches à servir d'abord. En 2001, l'iPod n'en retient que quelques-unes, soulignées ci-dessus : moi qui choisis, ma musique venue de mes CD, toute ma bibliothèque, dans la poche, en marchant, d'une seule main. Les autres valeurs ne sont pas rejetées : elles attendent au frigo, et on y revient plus bas.</p>
+<h3>2. Ce que les gens faisaient déjà</h3>
+<p>Avant l'iPod, les classeurs de CD et les compilations gravées étaient déjà des bricolages : la marche 2 de l'escalier de l'effort (fiche 2). Ils prouvaient moins un problème qu'un désir, celui d'avoir toute sa musique sur soi (fiche 3).</p>
+<h3>3. Choisir peu : pourquoi l'iPod a gagné en faisant moins</h3>
+<p>En 2001, l'iPod n'est pas le premier baladeur MP3. Certains concurrents en font même plus : radio FM, enregistrement vocal. Pourtant, il les a progressivement écrasés.</p>
+<div class="tw"><table>
+<thead><tr><th>Caractéristique (2001)</th><th>Baladeurs MP3 standards</th><th>Premier iPod</th></tr></thead>
+<tbody>
+<tr><td>Capacité et taille</td><td>Soit très petits (une vingtaine de chansons), soit énormes et lourds</td><td>1 000 chansons dans le format d'un jeu de cartes</td></tr>
+<tr><td>Vitesse de transfert</td><td>USB 1.1, très lent : plusieurs heures</td><td>FireWire : 1 000 chansons en moins de 10 minutes</td></tr>
+<tr><td>Interface</td><td>Boutons classiques, navigation laborieuse</td><td>Molette rotative rapide et ergonomique</td></tr>
+<tr><td>Gestion logicielle</td><td>Glisser-déposer manuel, logiciels tiers instables</td><td>Synchronisation automatique avec iTunes</td></tr>
+</tbody></table></div>
+<p>Les concurrents faisaient un peu de tout, mais rien vraiment bien. L'iPod fait peu de choses, mais il fait parfaitement les trois qui comptent le plus : emporter toute sa bibliothèque, l'avoir sur soi en mouvement, et retrouver un morceau d'une seule main.</p>
+<div class="grid2">
+<div class="outline" style="margin:0"><strong>Une fonction à moitié réussie</strong> ne fait pas choisir un produit. On choisit un baladeur pour ce qu'il fait mieux que tous les autres.</div>
+<div class="outline" style="margin:0"><strong>Chaque fonction a un coût</strong> : place, batterie, boutons et temps de développement pris aux fonctions essentielles.</div>
+<div class="outline" style="margin:0"><strong>La promesse doit tenir en une phrase.</strong> « 1 000 chansons dans la poche » se comprend tout de suite.</div>
+<div class="outline" style="margin:0"><strong>Les autres fonctions peuvent attendre</strong>, et s'activer quand le cœur est gagné.</div>
+</div>
+<p>Pour Léa, la leçon est la même : mieux vaut résoudre parfaitement la prévision des commandes pour les cantines que tout le gaspillage pour tous les restaurants.</p>
+<h3>4. Ce qui est sorti du frigo, et quand</h3>
+<p>L'histoire de la gamme se lit comme l'ajout successif de pistes sorties du frigo, de l'iTunes Store en 2003 au kit Nike+ en 2006, quand les conditions l'ont permis : coût des composants, maturité du marché, accords avec les maisons de disques. La radio et l'enregistrement sont restés longtemps au frigo : utiles, mais étrangers au cœur de la promesse.</p>
+<p><strong>Confier une fonction à un autre maillon.</strong> Aucun iPod ne gérait lui-même l'import, l'achat ou l'organisation de la musique : tout passait par iTunes sur l'ordinateur. L'appareil reste simple parce que la complexité est déplacée ailleurs.</p>
+<p><strong>Couper volontairement une piste centrale.</strong> L'iPod shuffle (2005) renonce à « choisir ce que j'écoute » : pas d'écran, seulement la lecture aléatoire ou dans l'ordre d'une sélection préparée par iTunes. Face aux baladeurs flash de l'époque, il gagne en faisant encore moins qu'eux.</p>
+<div class="tw"><table>
+<thead><tr><th>Caractéristique (2005)</th><th>Baladeurs flash (Rio, iRiver, Sony)</th><th>Premier iPod shuffle</th></tr></thead>
+<tbody>
+<tr><td>Écran</td><td>Petit écran LCD, menus complexes</td><td>Aucun écran : la lecture aléatoire comme philosophie</td></tr>
+<tr><td>Alimentation</td><td>Souvent des piles AAA ou un câble dédié</td><td>Batterie intégrée, prise USB sous le capuchon</td></tr>
+<tr><td>Musique</td><td>Tri manuel laborieux dans des dossiers</td><td>Remplissage en un clic grâce à iTunes</td></tr>
+<tr><td>Poids</td><td>Plus massifs à cause des piles</td><td>22 grammes, porté autour du cou</td></tr>
+</tbody></table></div>
+<p>On peut couper une piste même centrale, à condition de savoir qui, ou quoi, la sert à sa place.</p>
+</div>
+<div id="annexe-c" style="margin-top:72px">
+<h2>Annexe C · Pour le formateur : d'où viennent les idées</h2>
+<p>Pour le formateur ou le lecteur curieux : d'où viennent les idées de ce manuel, et où elles apparaissent.</p>
+<div class="tw"><table>
+<thead><tr><th>Source</th><th>Idée reprise</th><th>Où dans ce manuel</th></tr></thead>
+<tbody>
+<tr><td><strong>Taxonomie</strong></td><td>Classer les éléments d'un domaine en catégories et sous-catégories</td><td>Fiche 1, découper</td></tr>
+<tr><td><strong>Ontologie</strong></td><td>Décrire les acteurs d'un domaine et leurs relations ; un modèle de domaine, pas le sens philosophique du mot</td><td>Fiche 3, la carte de Léa</td></tr>
+<tr><td><strong>Langage</strong></td><td>Les mots propres à un domaine révèlent la façon dont il est pensé</td><td>Fiche 2, écouter</td></tr>
+<tr><td><strong>KAOS</strong></td><td>Buts et obstacles ; un but peut être confié à un agent de l'environnement plutôt qu'au système à concevoir</td><td>Fiche 5, le frigo, motif « quelqu'un d'autre le fait déjà »</td></tr>
+<tr><td><strong>i*</strong></td><td>Dépendances stratégiques entre acteurs et vulnérabilités qu'elles créent</td><td>Fiche 3, relier</td></tr>
+<tr><td><strong>Domain-Driven Design</strong> (Eric Evans)</td><td>Le langage partagé (<em>ubiquitous language</em>) avec les gens du domaine</td><td>Fiches 2 et 7, leurs mots</td></tr>
+<tr><td><strong>Langages spécifiques au domaine</strong> (DSL)</td><td>Le domaine comme grammaire dans laquelle s'écrit la solution</td><td>Fiche 7, la solution</td></tr>
+<tr><td><strong>Architecture Decision Records</strong> (ADR)</td><td>Tracer contexte, décision et conditions de révision</td><td>Fiche 5, la fiche frigo</td></tr>
+<tr><td><em>The Mom Test</em> (Rob Fitzpatrick)</td><td>Interroger sur le passé concret plutôt que sur des intentions</td><td>Fiche 2, faire raconter</td></tr>
+</tbody></table></div>
+<p>Les formalismes servent de clés conceptuelles, pas de notation à maîtriser : on garde les notions de but, d'obstacle, de dépendance et de contribution pondérée, en allégeant la notation selon le public.</p>
+</div>
+<div class="foot"><span>Stéphane Dehousse</span><span>Décembre 2026</span></div>
+</section>
+</div>
+
+<script>
+(function(){
+  var KEY='manuel-decouverte-cases';
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){saved={};}
+  document.querySelectorAll('.chk input').forEach(function(box){
+    if(saved[box.id])box.checked=true;
+    box.addEventListener('change',function(){
+      saved[box.id]=box.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
+    });
+  });
+})();
+</script>
+
+</body></html>
