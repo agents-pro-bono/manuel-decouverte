@@ -206,6 +206,16 @@ td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
 .exo ol{margin:8px 0 0;padding-left:22px}
 details.cor{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
 details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;font-weight:700;color:var(--ct)}
+.fb>summary{list-style:none;cursor:pointer;display:inline-flex;gap:10px;align-items:center;margin-top:12px;font-family:var(--display);font-size:12px;font-weight:700;color:var(--ct);padding:9px 16px;border:1.5px solid var(--c);border-radius:999px}
+.fb>summary::-webkit-details-marker{display:none}
+.fb>summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.fb>summary .chev{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+.fb[open]>summary .chev{transform:rotate(-135deg);margin-top:4px}
+.fb[open]>summary .o,.fb:not([open])>summary .f{display:none}
+.fiche:has(.fb:not([open])){margin-top:22px;padding-top:0;border-top:0}
+.fiche .head{cursor:pointer}
+.ftools{display:flex;gap:10px;justify-content:flex-end;margin-top:36px}
+.ftools button{font:700 12px var(--display);padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
 .relay{margin:22px 0 0;font-size:16px}
 .relay b{color:var(--ct)}
 .loop{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr) minmax(0,.8fr);gap:10px;margin:18px 0}
@@ -309,6 +319,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <p class="small muted">Dans chaque fiche, les cases « À toi de jouer » se cochent directement sur cette page.</p>
 </section>
 
+<div class="ftools"><button type="button" id="openAll">Tout déplier</button><button type="button" id="closeAll">Tout replier</button></div>
 <!-- FICHE 1 -->
 <section class="fiche s1" id="fiche1">
 <div class="head"><span class="sticker">Fiche 1 sur 7</span>
@@ -316,6 +327,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Savoir à qui parler en premier</div><div><b>Durée</b>Une à deux heures</div><div><b>Matériel</b>Ton point de départ en une phrase, une feuille, un crayon</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="n" aria-current="step" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Pour qui</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q on"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb" open><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : si tu interroges tout le monde, tu n'apprends rien de personne. Des gens trop différents donnent des réponses qui s'annulent.</p>
 <p class="relay"><b>Tu arrives avec</b> ton point de départ : une thématique, une audience, un problème supposé <span aria-hidden="true">→</span> <b>tu repars avec</b> 3 ou 4 groupes, un groupe choisi et 5 personnes à contacter.</p>
 <span class="rub">Comment faire</span>
@@ -345,6 +357,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="retiens"><span class="k">La règle</span>Choisis un groupe précis avant de parler à qui que ce soit. Tes entretiens corrigeront ton découpage.</div>
 <div class="valid"><span class="k">Étape validée quand…</span>tu peux nommer 3 ou 4 groupes, tu en as choisi un, et tu as 5 personnes à contacter.</div>
 <div class="more"><span class="k">Pour s'exercer</span><p style="margin:0">Tu peux aussi découper une promesse plutôt qu'une audience. <a href="#annexe-b">L'annexe B</a> le fait sur un produit connu, l'iPod.</p></div>
+</details>
 </section>
 
 <!-- FICHE 2 -->
@@ -354,6 +367,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Comprendre le problème avec leurs mots</div><div><b>Durée</b>5 entretiens de 30 à 45 minutes</div><div><b>Matériel</b>Une question d'ouverture, quelques relances, des post-it, un crayon</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="n" aria-current="step" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Leurs mots</strong></span><div class="mini" aria-hidden="true"><i class="m on"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : le problème existe dans leurs mots et dans leurs gestes. Pas dans ta tête.</p>
 <p class="relay"><b>Tu arrives avec</b> un groupe choisi et 5 personnes à contacter <span aria-hidden="true">→</span> <b>tu repars avec</b> des récits notés mot pour mot, les signes de problème repérés, et une marche par personne.</p>
 <p style="margin-top:22px">Un entretien ne sert pas à demander aux gens s'ils ont un problème. Fais-les raconter leur pratique, puis cherche le problème dans ce qu'ils ont raconté. D'où deux moments : pendant l'entretien, et dans l'heure qui suit.</p>
@@ -423,6 +437,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="retiens"><span class="k">La règle</span>Fais raconter, puis repère. Ce qu'ils ont fait compte. Ce qu'ils feraient « sûrement » ne compte pas.</div>
 <div class="valid"><span class="k">Étape validée quand…</span>tu as mené 5 entretiens qui font raconter la pratique sans nommer le problème, noté les mots exacts sur des post-it, repéré les signes de problème dans chaque récit, et situé chaque personne sur l'escalier de l'effort.</div>
 <div class="more"><span class="k">Pour aller plus loin</span><p style="margin:0"><strong>Une nuance.</strong> L'absence de recherche ne prouve pas toujours l'absence de problème. Elle peut venir de la résignation (« il n'existe rien ») ou d'un problème très récent. Le test : si le problème coûte un temps ou un argent mesurable et que rien n'a été tenté, c'est de la résignation. L'opportunité existe alors, mais il faudra convaincre que le problème peut se résoudre avant de vendre la solution.</p></div>
+</details>
 </section>
 
 <!-- FICHE 3 -->
@@ -432,6 +447,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Voir où le problème se loge entre les acteurs</div><div><b>Durée</b>Une heure, après les entretiens</div><div><b>Matériel</b>Les post-it des entretiens, une grande feuille</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="n" aria-current="step" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>La carte</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c on"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : le problème se cache rarement chez une seule personne. Il se loge entre elles.</p>
 <p class="relay"><b>Tu arrives avec</b> les post-it de tes entretiens et les signes de problème repérés <span aria-hidden="true">→</span> <b>tu repars avec</b> une carte : qui souffre, qui décide, qui paie, où ça coince, et quand.</p>
 <span class="rub">Comment faire</span>
@@ -483,6 +499,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <p class="warn"><strong>Attention.</strong> Ne dessine pas la carte de tête : tu dessinerais ton idée. Chaque acteur et chaque relation doivent venir d'un entretien. Un acteur que tu imagines reste en pointillés jusqu'à preuve du contraire.</p>
 <div class="retiens"><span class="k">La règle</span>Ne dessine que ce que tu as entendu. Celui qui souffre n'est souvent ni celui qui décide, ni celui qui paie.</div>
 <div class="valid"><span class="k">Étape validée quand…</span>la carte montre qui souffre, qui décide et qui paie, les règles et les outils qui pèsent sur eux, et au moins un moment déclencheur.</div>
+</details>
 </section>
 
 <!-- FICHE 4 -->
@@ -492,6 +509,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Savoir par où continuer</div><div><b>Durée</b>30 minutes, à chaque tour de boucle</div><div><b>Matériel</b>La carte, des pastilles de trois tailles</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="n" aria-current="step" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Ce qui compte</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k on"></i><i class="f"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : sans poids, tout se vaut, et tu repars dans toutes les directions à la fois.</p>
 <p class="relay"><b>Tu arrives avec</b> la carte, et les coûts entendus en entretien <span aria-hidden="true">→</span> <b>tu repars avec</b> un poids par groupe, et l'hypothèse à tester au prochain entretien.</p>
 <span class="rub">Comment faire</span>
@@ -564,6 +582,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div></div><div class="ql" style="text-align:center">Peu prouvée</div><div class="ql muted" style="text-align:center">Bien prouvée</div>
 </div>
 </div>
+</details>
 </section>
 
 <!-- FICHE 5 -->
@@ -573,6 +592,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Choisir sans rien perdre</div><div><b>Durée</b>45 minutes, à chaque tour de boucle</div><div><b>Matériel</b>La carte, une boîte frigo, des fiches frigo</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="n" aria-current="step" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Au frigo</strong>, corrige <strong>Pour qui</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q on"></i><i class="c"></i><i class="k"></i><i class="f on"></i><i class="v"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : tu ne peux ni tout explorer ni tout construire. Trier, c'est choisir sans rien perdre.</p>
 <p class="relay"><b>Tu arrives avec</b> la carte pondérée et tous tes post-it <span aria-hidden="true">→</span> <b>tu repars avec</b> un découpage corrigé, un groupe prioritaire et un frigo.</p>
 <span class="rub">Comment faire</span>
@@ -640,6 +660,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="valid"><span class="k">Étape validée quand…</span>la carte est redessinée, et chaque piste écartée est au frigo avec sa condition de retour.</div>
 <div class="more"><span class="k">Pour aller plus loin</span><p>Mettre au frigo vaut aussi pour une solution : <a href="#annexe-b">l'annexe B</a> montre ce que l'iPod a laissé de côté en 2001, et ce qu'il a ressorti ensuite.</p>
 </div>
+</details>
 </section>
 
 <!-- FICHE 6 -->
@@ -649,6 +670,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>S'assurer d'avoir compris comme eux</div><div><b>Durée</b>5 minutes en fin d'entretien</div><div><b>Matériel</b>Une phrase qui résume leur problème</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="d" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a class="n" aria-current="step" href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>Leur problème</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v on"></i><i class="e"></i><i class="s"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : tu crois avoir compris. Eux seuls peuvent te le confirmer.</p>
 <p class="relay"><b>Tu arrives avec</b> le groupe prioritaire et ses mots <span aria-hidden="true">→</span> <b>tu repars avec</b> leur problème en une phrase, reconnu trois fois ; ou une correction à rapporter à l'étape 2.</p>
 <span class="rub">Comment faire</span>
@@ -687,6 +709,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <p class="warn"><strong>Attention.</strong> Un « oui, c'est intéressant » est la façon polie de dire non. Cherche le « c'est exactement ça » immédiat, ou la personne qui complète la phrase elle-même.</p>
 <div class="retiens"><span class="k">La règle</span>Lis ta phrase, puis tais-toi. Si on te corrige, tant mieux : tu viens d'apprendre quelque chose. Retourne écouter.</div>
 <div class="valid"><span class="k">Étape validée quand…</span>trois personnes d'affilée répondent « c'est exactement ça » ou complètent la phrase.</div>
+</details>
 </section>
 
 <!-- FICHE 7 -->
@@ -696,6 +719,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="info"><div><b>Objectif</b>Prouver qu'ils agiront, et le dire avec leurs mots</div><div><b>Durée</b>De quelques jours à quelques semaines</div><div><b>Matériel</b>Un test à la main, l'escalier de l'engagement</div></div>
 <div class="hfoot"><nav class="dots" aria-label="Aller à une autre fiche"><a class="d" href="#fiche1" title="Fiche 1 · Découper" aria-label="Fiche 1 : Découper"></a><a class="d" href="#fiche2" title="Fiche 2 · Écouter" aria-label="Fiche 2 : Écouter"></a><a class="d" href="#fiche3" title="Fiche 3 · Relier" aria-label="Fiche 3 : Relier"></a><a class="d" href="#fiche4" title="Fiche 4 · Pondérer" aria-label="Fiche 4 : Pondérer"></a><a class="d" href="#fiche5" title="Fiche 5 · Trier" aria-label="Fiche 5 : Trier"></a><a class="d" href="#fiche6" title="Fiche 6 · Vérifier" aria-label="Fiche 6 : Vérifier"></a><a class="n" aria-current="step" href="#fiche7" title="Fiche 7 · Engager" aria-label="Fiche 7 : Engager"></a></nav><div class="fills"><span>Remplit : <strong>L'engagement</strong> et <strong>La solution</strong></span><div class="mini" aria-hidden="true"><i class="m"></i><i class="q"></i><i class="c"></i><i class="k"></i><i class="f"></i><i class="v"></i><i class="e on"></i><i class="s on"></i></div></div></div>
 </div>
+<details class="fb"><summary><span class="o">Ouvrir la fiche</span><span class="f">Replier la fiche</span><span class="chev" aria-hidden="true"></span></summary>
 <p class="why">Pourquoi : « super idée » ne coûte rien. Un geste, si. Et une solution n'est adoptée que si elle parle leur langue.</p>
 <p class="relay"><b>Tu arrives avec</b> un problème reconnu par trois personnes <span aria-hidden="true">→</span> <b>tu repars avec</b> un geste qui leur coûte, puis la solution en une phrase.</p>
 <span class="rub">Comment faire</span>
@@ -735,6 +759,7 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
 <div class="retiens"><span class="k">La règle</span>Cherche un geste qui leur coûte, puis dis ta solution avec leurs mots.</div>
 <div class="valid"><span class="k">Étape validée quand…</span>au moins une personne a fait un geste de marche 3 ou 4, et la solution se décrit en une phrase avec leurs mots.</div>
 <div class="more"><span class="k">Pour aller plus loin</span><p style="margin:0">La solution n'est pas une rupture avec la découverte : c'est sa dernière brique, le moment où le langage partagé décrit une expérience que l'audience reconnaît comme la sienne. Le domaine forme alors une sorte de grammaire dans laquelle la solution s'écrit.</p></div>
+</details>
 </section>
 
 <section class="part" id="resultat" style="margin-top:96px">
@@ -1052,6 +1077,48 @@ details.cor summary{cursor:pointer;font-family:var(--display);font-size:12px;fon
       try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}
     });
   });
+})();
+
+(function(){
+  var KEY='manuel-decouverte-fiches';
+  var st=null;
+  try{st=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){st=null;}
+  var fiches=[].slice.call(document.querySelectorAll('.fiche'));
+  function save(){
+    var o={};
+    fiches.forEach(function(f){o[f.id]=f.querySelector('.fb').open;});
+    try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}
+  }
+  fiches.forEach(function(f){
+    var d=f.querySelector('.fb');
+    if(st&&typeof st[f.id]==='boolean')d.open=st[f.id];
+    d.addEventListener('toggle',save);
+    f.querySelector('.head').addEventListener('click',function(e){
+      if(e.target.closest('a'))return;
+      d.open=!d.open;
+    });
+  });
+  function openTarget(){
+    var id=location.hash.slice(1);
+    if(!id)return;
+    var el=document.getElementById(id);
+    if(!el)return;
+    var f=el.closest('.fiche');
+    if(f){f.querySelector('.fb').open=true;el.scrollIntoView();}
+  }
+  window.addEventListener('hashchange',openTarget);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');
+    if(!a)return;
+    var el=document.getElementById(a.getAttribute('href').slice(1));
+    var f=el&&el.closest('.fiche');
+    if(f)f.querySelector('.fb').open=true;
+  });
+  openTarget();
+  function all(v){fiches.forEach(function(f){f.querySelector('.fb').open=v;});}
+  document.getElementById('openAll').addEventListener('click',function(){all(true);});
+  document.getElementById('closeAll').addEventListener('click',function(){all(false);});
+  window.addEventListener('beforeprint',function(){all(true);});
 })();
 </script>
 
